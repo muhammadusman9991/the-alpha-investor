@@ -4,6 +4,16 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    date: "2026-11-28",
+    tag: "abudhabi",
+    tagLabel: "Abu Dhabi",
+    title: "Eagle Hills launches The Harbour at Ramhan Marina — 88 waterfront apartments, 1BR from AED 2.7m",
+    summary: "Eagle Hills has opened expressions of interest for The Harbour, the first apartment building at Ramhan Marina on Ramhan Island, Abu Dhabi, with the sales launch on 28–29 November 2026, per launch notices to agents reported by Luxwell Real Estate. The building holds 88 one-, two- and three-bedroom apartments around an infinity pool at the water's edge, with one-bedroom homes from AED 2,698,888 on Eagle Hills' indicative November price list. Expected handover is December 2028 (indicative), and Ramhan Island's masterplan includes around 1,060 villas, about 900 marina apartments, a 120-key hotel and 120 serviced residences.",
+    takeaway: "A first release on a new island means early pricing — but the price list and payment plan are still marked indicative, so confirm the final figures and the December 2028 handover in the Sale and Purchase Agreement before reserving.",
+    source: "Luxwell Real Estate (Eagle Hills)",
+    url: "https://www.luxwellrealestate.com/post/the-harbour-ramhan-marina-eagle-hills-abu-dhabi-launch"
+  },
+  {
     date: "2026-11-27",
     tag: "abudhabi",
     tagLabel: "Abu Dhabi",
@@ -22,6 +32,16 @@ const NEWS_ITEMS = [
     takeaway: "A signed construction contract is stronger than a launch brochure — Palm Jebel Ali is moving from renders to cranes, but for off-plan buyers the check stays the same: price per sq ft against the island's recent sold prices and the escrow account before booking.",
     source: "Dubai Property Post (Dubai Media Office)",
     url: "https://www.dubaipropertypost.com/nakheel-awards-aed1-4bn-plus-contract-for-176-palm-jebel-ali-villas/"
+  },
+  {
+    date: "2026-11-26",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Dubai registers 8,238 sales worth AED 18.3bn in November so far — off-plan 62% of deals",
+    summary: "Dubai Land Department registrations to 26 November 2026 show 8,238 residential sales worth AED 18.3 billion, per McCone Properties' reading of the DLD register. Off-plan accounted for 5,099 deals (62%) against 3,139 completed homes, and a completed home changed hands at a median AED 1.53 million, AED 1,464 per sq ft — 3% more per sq ft than in November 2025. Jumeirah Village Circle was the busiest community with 654 sales, and the dearest home registered was an AED 85 million off-plan seven-bedroom at Como Residences, Palm Jumeirah.",
+    takeaway: "Off-plan is still carrying nearly two-thirds of Dubai's deals even in a calmer month — for buyers, the signal is steady demand with room to negotiate, so judge each project on its district's registered median price per sq ft, not the launch brochure.",
+    source: "McCone Properties (DLD data)",
+    url: "https://www.mcconeproperties.com/reports/2026-11"
   },
   {
     date: "2026-11-26",
@@ -182,26 +202,6 @@ const NEWS_ITEMS = [
     takeaway: "New beachfront supply in established Jumeirah 1 is rare, but with no prices published yet, wait for the official price list and compare per sq ft against recent Jumeirah sold prices before reserving.",
     source: "Mina Property (WAM / Dubai Holding Real Estate)",
     url: "https://minaproperty.com/solaya-meraas-jumeirah-1/"
-  },
-  {
-    date: "2026-11-16",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Dubai luxury off-plan sales hit AED 77.93bn in ten months — 6,441 deals above AED 5m",
-    summary: "Dubai recorded AED 77.93 billion in developer off-plan sales of homes priced above AED 5 million in the first ten months of 2026, per Dubai Land Department data analysed by fäm Properties and reported on 16 November 2026. Buyers paid an average of AED 12.1 million across 6,441 villas, apartments and townhouses, with villas accounting for 57% of the value at AED 44.45 billion. The AED 5–10 million bracket led on volume with 4,114 deals worth AED 27.54 billion, and Al Yelayiss 5 was the top area with 949 luxury developer sales.",
-    takeaway: "Luxury off-plan demand is concentrated — villas and the AED 5–10m bracket carry the volume — so for buyers, the headline total is less useful than the per-sq-ft price of the specific project against its district's recent sold prices.",
-    source: "MENAFN (fäm Properties / DLD data)",
-    url: "https://menafn.com/1111966688/Dubai-Records-AED7793-Billion-In-Developer-Off-Plan-Luxury-Home-Sales-In-First-Ten-Months-Of-2026"
-  },
-  {
-    date: "2026-11-16",
-    tag: "abudhabi",
-    tagLabel: "Abu Dhabi",
-    title: "Al Ain Asset Management and Emaar launch Dh8bn of Abu Dhabi projects — first 452 units on Al Maryah Island",
-    summary: "Abu Dhabi-based Al Ain Asset Management is partnering with Emaar Hospitality to launch five property projects valued at Dh8 billion (US$2.17 billion) in Abu Dhabi, per The National on 16 November 2026. The first project comprises 452 apartment units plus penthouses on Al Maryah Island, with one-bedroom homes starting at Dh3.7 million and sales set to begin soon. The launch comes as Abu Dhabi recorded 38,483 property transactions worth Dh171.26 billion in the first nine months of 2026, per the Abu Dhabi Real Estate Centre.",
-    takeaway: "A Dh8bn pipeline on Al Maryah Island adds real supply to the capital's strongest district — compare the Dh3.7m entry price per sq ft against Al Maryah's recent sold prices before booking, and check the payment plan and escrow account.",
-    source: "The National (via IndexBox)",
-    url: "https://www.indexbox.io/blog/al-ain-asset-management-and-emaar-hospitality-launch-dh8-billion-abu-dhabi-property-projects/"
   },
 ];
 
