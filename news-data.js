@@ -5,6 +5,16 @@
 const NEWS_ITEMS = [
   {
     date: "2026-11-28",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Dubai logs AED 7.75bn in sales in the week to 27 November — value up 5.9% on the week before",
+    summary: "Dubai recorded 2,502 property sales worth AED 7.75 billion in the week from 23 to 27 November 2026, per the Dubai Land Department dashboard checked on 28 November by Dubai Property Post. Weekly sales value rose about 5.9% after falling 8.8% the week before, and 938 mortgages worth AED 4.20 billion were registered in the same week. The combined registered value of sales, mortgages and gifts for the week was about AED 13.35 billion.",
+    takeaway: "Weekly value is climbing again after a dip — but a week's total is a mix of deal sizes, not a price signal, so judge any off-plan project on its district's registered median price per sq ft and the escrow account before booking.",
+    source: "Dubai Property Post (DLD dashboard)",
+    url: "https://www.dubaipropertypost.com/dubai-property-transactions-tracker/"
+  },
+  {
+    date: "2026-11-28",
     tag: "abudhabi",
     tagLabel: "Abu Dhabi",
     title: "Eagle Hills launches The Harbour at Ramhan Marina — 88 waterfront apartments, 1BR from AED 2.7m",
@@ -115,6 +125,16 @@ const NEWS_ITEMS = [
   },
   {
     date: "2026-11-24",
+    tag: "rak",
+    tagLabel: "Ras Al Khaimah",
+    title: "Wynn Al Marjan Island to launch 43-metre superyacht for weddings and events when the resort opens in 2027",
+    summary: "Wynn Al Marjan Island will introduce a 43.2-metre superyacht, named Natural 9, to host weddings, private celebrations and corporate events when the resort opens in 2027, Khaleej Times reported on 24 November 2026. The yacht will be based at Wynn Marina, accommodating up to 150 guests while docked, and will sit near Coral Court, the resort's dedicated events centre with a column-free Grand Ballroom. Wynn Resorts says the 1,530-room resort, budgeted at about US$5.7 billion, is currently expected to open in September 2027.",
+    takeaway: "Another piece of Wynn's events infrastructure is taking shape ahead of the September 2027 opening — for RAK off-plan buyers it supports the tourism case for Al Marjan Island, but judge any project on its handover date and sold prices per sq ft, not the resort alone.",
+    source: "Khaleej Times (Wynn Al Marjan Island)",
+    url: "https://www.khaleejtimes.com/uae/rak-wynn-al-marjan-island-43-metre-superyacht-events-2027?amp=1"
+  },
+  {
+    date: "2026-11-24",
     tag: "dubai",
     tagLabel: "Dubai",
     title: "Nakheel launches 216 waterfront homes at Palm Central Private Residences on Palm Jebel Ali",
@@ -132,6 +152,16 @@ const NEWS_ITEMS = [
     takeaway: "RAK Central keeps pulling new developers in — for off-plan buyers, the Q4 2027 handover is close enough to judge on the developer's delivery record, so compare any price per sq ft against Mina Al Arab's recent sold prices.",
     source: "Gulf Construction Online (Marjan)",
     url: "https://gulfconstructiononline.com/ArticleTA/294947/dara-properties-in-deal-with-marjan-to-buy-prime-rak-plot-"
+  },
+  {
+    date: "2026-11-23",
+    tag: "abudhabi",
+    tagLabel: "Abu Dhabi",
+    title: "Abu Dhabi records 903 home sales worth AED 4.11bn in a week — second-highest week of the past year",
+    summary: "Abu Dhabi recorded 903 home sales worth AED 4.11 billion in the week of 15–21 November 2026, per ADREC registration data analysed by Nikhita and published on 23 November. That is up 66% on the previous week by count and 125% by value, with new developer sales at 79% of the total and a median price of AED 1,635 per sq ft. Much of the headline was registration batches from earlier sales — Aldar's Al Ghadeer contributed 188 and Modon's Wadeem Gardens 102 — while underlying sales of 278 sat 11% below the four-week average.",
+    takeaway: "A record-looking week that is mostly paperwork catching up, not a surge in new demand — for off-plan buyers the useful signal is the steady underlying median, so compare any price per sq ft against the project's own registered sales before reserving.",
+    source: "Nikhita (ADREC / DARI)",
+    url: "https://nikhitauae.com/market-week-2026-11-15"
   },
   {
     date: "2026-11-22",
@@ -173,35 +203,6 @@ const NEWS_ITEMS = [
     source: "WAM (InterNations Expat City Ranking 2026)",
     url: "https://www.wam.ae/en/article/c3bg9t6-ras-khaimah-named-world%E2%80%99s-no-city-for-expats-2026"
   },
-  {
-    date: "2026-11-18",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Meraas launches 97 villas at Nad Al Sheba Gardens — and a private school in the community",
-    summary: "Meraas, a member of Dubai Holding Real Estate, has launched 97 four- and five-bedroom standalone villas at Nad Al Sheba Gardens, reported on 18 November 2026. The release comprises 55 four-bedroom and 42 five-bedroom homes along the northern edge of the master community, many overlooking green spaces and landscaped parks. Alongside the homes, Meraas announced plans for a private school on the development's north-western boundary, and the wider masterplan includes a wave pool, multi-sports court, cycling and running tracks, and the adjacent Nad Al Sheba Gardens Mall. No prices or handover date were disclosed.",
-    takeaway: "Family villas plus a school in one release is aimed at end-user buyers, not flippers — with no prices published, wait for the official price list and compare per sq ft against recent villa sales in Nad Al Sheba before reserving.",
-    source: "Emirates 24|7 (via UECN)",
-    url: "https://uecn.org/meraas-launches-97-villas-and-plans-private-school-at-nad-al-sheba-gardens/"
-  },
-  {
-    date: "2026-11-17",
-    tag: "uae",
-    tagLabel: "UAE",
-    title: "Dubai tops global branded residences ranking — RAK third, Abu Dhabi eighth",
-    summary: "Dubai ranks first, Ras Al Khaimah third and Abu Dhabi eighth among the world's top branded residences markets in Savills' Branded Residences Annual Report 2026–2027, reported on 16–17 November 2026. The UAE ranks second globally at country level, behind the United States, and the GCC holds 99 completed branded residential projects with a further 251 in the pipeline — the largest pipeline of any sub-region covered. Savills puts the average global brand premium at 38% in 2026, up from 33% in 2025.",
-    takeaway: "Branded residences keep expanding, but a brand premium is paid at purchase and only partly proven at resale — compare any branded launch per sq ft against unbranded stock in the same district before booking.",
-    source: "The Gulf Pulse (Savills Branded Residences Annual Report 2026–2027)",
-    url: "https://thegulfpulse.com/uae-branded-residences-top-10-markets/"
-  },
-  {
-    date: "2026-11-16",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Meraas releases new phase of Solaya beachfront community in Jumeirah 1",
-    summary: "Meraas has released a new phase of Solaya, its beachfront residential community in Jumeirah 1, announced on 16 November 2026 and reported by Emirates News Agency (WAM). The limited collection includes Classic Residences of two to five bedrooms and Signature Residences, including four-bedroom duplexes with private gardens and pools. The Foster + Partners-designed community holds 234 residences across nine buildings on a 40-acre beachfront site; prices, payment plan and handover date for the new phase were not announced.",
-    takeaway: "New beachfront supply in established Jumeirah 1 is rare, but with no prices published yet, wait for the official price list and compare per sq ft against recent Jumeirah sold prices before reserving.",
-    source: "Mina Property (WAM / Dubai Holding Real Estate)",
-    url: "https://minaproperty.com/solaya-meraas-jumeirah-1/"
-  },
 ];
+
 
