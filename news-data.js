@@ -4,6 +4,26 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    date: "2026-11-30",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Missoni-branded residences launch on Dubai Islands — 132 homes from AED 2.75m, completion Q3 2029",
+    summary: "Tomorrow World Properties has launched The Bay Interiors by Missoni on Dubai Islands, reported on 30 November 2026. The development holds 132 two- and three-bedroom apartments and three- and four-bedroom penthouses with private pools, on the final plot beside the main yacht club on Island A, overlooking the marina. Prices start at AED 2.75 million on a 50/50 payment plan (10% on booking, 10% after 30 days, then 3% instalments), with completion scheduled for the third quarter of 2029. OCTA Properties is the exclusive commercialisation partner.",
+    takeaway: "A fashion-brand premium needs checking against Dubai Islands' registered sold prices per sq ft — compare the price list, the 50/50 plan and the escrow account before booking, and treat the Q3 2029 date as the developer's schedule, not a guarantee.",
+    source: "Real Estate Market Times (Tomorrow World Properties / Missoni)",
+    url: "https://www.remtimes.com/blogs/news/tomorrow-world-properties-launches-missoni-residences-on-dubai-islands.php"
+  },
+  {
+    date: "2026-11-30",
+    tag: "rak",
+    tagLabel: "Ras Al Khaimah",
+    title: "Wynn Al Marjan Island unveils 20 private Marina and Ocean Estates ahead of its 2027 opening",
+    summary: "Wynn Al Marjan Island has unveiled 20 private Marina and Ocean Estates, announced on 30 November 2026. The three- and five-bedroom waterfront properties form part of Enclave, a boutique hotel concept within the wider integrated resort, on a private peninsula overlooking the deepwater marina or the Arabian Gulf. The wider resort will have about 1,540 rooms and suites, more than 20 restaurants and lounges, a private marina and beachfront facilities, and is scheduled to open in 2027.",
+    takeaway: "Another piece of Wynn's offer is taking shape ahead of the 2027 opening — for RAK off-plan buyers it supports the tourism case for Al Marjan Island, but judge any project on its handover date and sold prices per sq ft, not the resort alone.",
+    source: "RUS Tourism News (Wynn Al Marjan Island)",
+    url: "https://www.rustourismnews.com/2026/11/30/wynn-al-marjan-island-unveils-20-exclusive-waterfront-estates/"
+  },
+  {
     date: "2026-11-28",
     tag: "dubai",
     tagLabel: "Dubai",
@@ -182,26 +202,6 @@ const NEWS_ITEMS = [
     takeaway: "Off-plan is still carrying the market even as launches slow — for buyers, the signal is steady demand with less launch-day pressure, so compare each project on its district's median price per sq ft and check the escrow account.",
     source: "Dubai Week (DLD open data)",
     url: "https://www.dubaiweek.ae/dubai-in-numbers/property-transactions/"
-  },
-  {
-    date: "2026-11-20",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "AVENEW launches The St. Regis Residences at Dubai Islands — 248 beachfront homes, completion Q4 2030",
-    summary: "AVENEW Development has launched The St. Regis Residences at Dubai Islands, a beachfront development in collaboration with Marriott International, announced on 20 November 2026. The project comprises 248 residences across two buildings, with one- to five-bedroom homes, and is expected to be completed in Q4 2030. It is the first of three adjacent branded residential and hospitality projects AVENEW plans on Dubai Islands. No prices or payment plan were disclosed at launch.",
-    takeaway: "A St. Regis flag on Dubai Islands adds another branded name to the island's pipeline — with no prices published, compare the eventual price list per sq ft against the island's completed resale stock before reserving, and check the escrow account.",
-    source: "Khaleej Times (AVENEW Development)",
-    url: "https://www.khaleejtimes.com/business/property/avenew-development-launches-the-st-regis-residences-at-dubai-islands?amp=1"
-  },
-  {
-    date: "2026-11-18",
-    tag: "rak",
-    tagLabel: "Ras Al Khaimah",
-    title: "Ras Al Khaimah named the world's No. 1 city for expats in 2026 — Dubai 4th, Abu Dhabi 5th",
-    summary: "Ras Al Khaimah has been named the world's No. 1 city for expatriates in the 2026 Expat City Ranking by InterNations, announced on 18 November 2026. The emirate placed first among 33 cities worldwide, rising from sixth in 2024, based on the annual Expat Insider survey of 8,000 expatriates from 162 nationalities. RAK ranked first in the Ease of Settling In, Working Abroad and Expat Essentials indices and second in Personal Finance and General Happiness; 69% of RAK respondents were positive on housing affordability, against 32% worldwide. Dubai ranked fourth and Abu Dhabi fifth, putting three UAE cities in the world's top five.",
-    takeaway: "A No. 1 expat ranking is a demand signal, not a price guarantee — for RAK off-plan buyers, it strengthens the case for rental demand near Al Marjan and Mina Al Arab, but judge any project on its handover date and sold prices per sq ft, not the headline.",
-    source: "WAM (InterNations Expat City Ranking 2026)",
-    url: "https://www.wam.ae/en/article/c3bg9t6-ras-khaimah-named-world%E2%80%99s-no-city-for-expats-2026"
   },
 ];
 
