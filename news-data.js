@@ -4,6 +4,16 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    date: "2026-12-01",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Azizi opens December offers — up to 20% off selected projects, DLD waivers and a new 25/75 plan at Azizi Venice",
+    summary: "Azizi Developments announced its December 2026 offers on 1 December 2026, per the developer feed logged by Mitchells Commercial Realty. Selected projects carry discounts of up to 20%, with DLD waivers available, and Azizi Venice Phase 1 moves to a new 25/75 payment plan. The offer follows an extra 4% discount across projects that has run since 2 November, and Riviera Phase 4 runs separately at 25% off with a 20/80 plan.",
+    takeaway: "A 20% discount or a DLD waiver is only worth something if the price itself is right — compare the discounted price per sq ft against the project's registered sold prices, and confirm the offer in writing on the booking form before the month ends.",
+    source: "Mitchells Commercial Realty (Azizi Developments)",
+    url: "https://www.mitchellscommercialrealty.com/developer-news"
+  },
+  {
     date: "2026-11-30",
     tag: "dubai",
     tagLabel: "Dubai",
@@ -192,16 +202,6 @@ const NEWS_ITEMS = [
     takeaway: "A metro line three years from opening is a slow-burn catalyst, not a launch-day signal — for off-plan buyers near its stations, it supports the area's long-term case, but judge any project on its handover date and sold prices per sq ft, not the 2029 opening alone.",
     source: "Gulf News (RTA)",
     url: "https://gulfnews.com/uae/dubai/sheikh-hamdan-reviews-dubai-metro-blue-line-progress-as-project-nears-30-completion-1.500756801"
-  },
-  {
-    date: "2026-11-21",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Dubai logs 2,566 sales worth AED 7.75bn in a week — off-plan 59% of deals, mortgages jump",
-    summary: "Dubai registered 2,566 property sales worth AED 7.75 billion in the week from 14 to 20 November 2026, per Dubai Land Department open data reported by Dubai Week on 21 November 2026. Off-plan accounted for 1,519 of the deals (59%) against 1,047 ready sales, up from 1,270 off-plan deals the previous week. In the same week 1,284 mortgages worth AED 3.45 billion were registered, up from 891 the week before.",
-    takeaway: "Off-plan is still carrying the market even as launches slow — for buyers, the signal is steady demand with less launch-day pressure, so compare each project on its district's median price per sq ft and check the escrow account.",
-    source: "Dubai Week (DLD open data)",
-    url: "https://www.dubaiweek.ae/dubai-in-numbers/property-transactions/"
   },
 ];
 
