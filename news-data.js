@@ -4,6 +4,26 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    date: "2026-12-02",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Binghatti's The Arts District Phase 1 sells out in 48 hours — Phase 2 EOIs open 2 December from AED 540K",
+    summary: "Phase 1 of Binghatti's The Arts District, an AED 17 billion master community in Al Rowaiyah First next to Dubai Academic City, sold out within 48 hours of expressions of interest opening on 27 November 2026, per Direct Deal UAE on 2 December 2026. Phase 2 expressions of interest opened on 2 December at 12:00 PM on a first-come, first-served basis, with studios from AED 540,000, one-bedrooms from AED 875,000 and two-bedrooms from AED 1,425,000, and a 7% early-bird EOI discount on the first 25% of inventory. The payment plan is 60/40 (40% on completion), with unit allocation on 9 December and the official unveiling planned for 20 January 2027.",
+    takeaway: "A 48-hour sell-out is a real demand signal, but Phase 2 prices are higher than Phase 1 — compare the price per sq ft against Al Rowaiyah and Dubailand registered sold prices, and confirm the escrow account and refund terms on the AED 75,000–200,000 EOI before paying.",
+    source: "Direct Deal UAE (Binghatti)",
+    url: "https://directdealuae.com/projects/the-arts-district-by-binghatti"
+  },
+  {
+    date: "2026-12-02",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Dubai logs 586 sales worth AED 1.47bn on 1 December — 46% above the 30-day average, off-plan 71.8% of deals",
+    summary: "Dubai Land Department registered 586 sales worth AED 1.47 billion on Tuesday 1 December 2026, 46% above the 30-day average session, per Broker Terminal's market close on 2 December 2026. Off-plan (developer and resale) made up 71.8% of deals, with a median sale of AED 1,144,280 at AED 1,756 per sq ft, and 2,914 leases were registered the same day. In the seven days to 1 December, 2,435 sales worth AED 6.09 billion were registered, 6.7% more by value than the week before.",
+    takeaway: "A strong National Day week for registrations — but the wider year is still cooling, with Jan–Nov sales 26% below 2025, so judge any off-plan project on its district's registered median price per sq ft rather than a single strong day.",
+    source: "Broker Terminal (DLD data)",
+    url: "https://brokerterminal.com/market-news/bulletins"
+  },
+  {
     date: "2026-12-01",
     tag: "dubai",
     tagLabel: "Dubai",
@@ -182,26 +202,6 @@ const NEWS_ITEMS = [
     takeaway: "RAK Central keeps pulling new developers in — for off-plan buyers, the Q4 2027 handover is close enough to judge on the developer's delivery record, so compare any price per sq ft against Mina Al Arab's recent sold prices.",
     source: "Gulf Construction Online (Marjan)",
     url: "https://gulfconstructiononline.com/ArticleTA/294947/dara-properties-in-deal-with-marjan-to-buy-prime-rak-plot-"
-  },
-  {
-    date: "2026-11-23",
-    tag: "abudhabi",
-    tagLabel: "Abu Dhabi",
-    title: "Abu Dhabi records 903 home sales worth AED 4.11bn in a week — second-highest week of the past year",
-    summary: "Abu Dhabi recorded 903 home sales worth AED 4.11 billion in the week of 15–21 November 2026, per ADREC registration data analysed by Nikhita and published on 23 November. That is up 66% on the previous week by count and 125% by value, with new developer sales at 79% of the total and a median price of AED 1,635 per sq ft. Much of the headline was registration batches from earlier sales — Aldar's Al Ghadeer contributed 188 and Modon's Wadeem Gardens 102 — while underlying sales of 278 sat 11% below the four-week average.",
-    takeaway: "A record-looking week that is mostly paperwork catching up, not a surge in new demand — for off-plan buyers the useful signal is the steady underlying median, so compare any price per sq ft against the project's own registered sales before reserving.",
-    source: "Nikhita (ADREC / DARI)",
-    url: "https://nikhitauae.com/market-week-2026-11-15"
-  },
-  {
-    date: "2026-11-22",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Dubai Metro Blue Line hits 29% completion — opening set for 9 September 2029",
-    summary: "Construction of Dubai's Metro Blue Line has reached 29 per cent, the RTA confirmed during Sheikh Hamdan's site visit on 22 November 2026, reported by Gulf News. Tunnel excavation is 55 per cent complete, underground stations 32 per cent, and bridge piers 62 per cent. The AED 20.5 billion, 30km line will serve 14 stations — including Dubai Creek Harbour, Dubai Festival City, International City, Dubai Silicon Oasis and Dubai Academic City — and is scheduled to open on 9 September 2029.",
-    takeaway: "A metro line three years from opening is a slow-burn catalyst, not a launch-day signal — for off-plan buyers near its stations, it supports the area's long-term case, but judge any project on its handover date and sold prices per sq ft, not the 2029 opening alone.",
-    source: "Gulf News (RTA)",
-    url: "https://gulfnews.com/uae/dubai/sheikh-hamdan-reviews-dubai-metro-blue-line-progress-as-project-nears-30-completion-1.500756801"
   },
 ];
 
