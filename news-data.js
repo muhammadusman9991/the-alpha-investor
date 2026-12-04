@@ -4,6 +4,26 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    date: "2026-12-04",
+    tag: "uae",
+    tagLabel: "UAE",
+    title: "UAE property transactions pass AED 808bn in the first nine months of 2026 — Abu Dhabi value up 76% year on year",
+    summary: "The UAE recorded about AED 808.06 billion in combined land, property and mortgage transactions across Dubai, Abu Dhabi, Sharjah and Ajman in the first nine months of 2026, according to research by Peak Trust Global Real Estate reported on 4 December 2026. Dubai led with AED 574.12 billion across 165,018 transactions, while Abu Dhabi followed with AED 171.26 billion across 38,483 transactions — a 76.1% rise in value year on year. Sharjah recorded AED 46.8 billion and Ajman AED 15.88 billion.",
+    takeaway: "Transaction value is still growing strongly in Abu Dhabi even as Dubai's monthly volume cools — for off-plan buyers, the emirate and the district matter more than the national headline, so compare any project against its own area's registered sales.",
+    source: "DXB Rest (Peak Trust Global Real Estate)",
+    url: "https://www.dxbrest.ae/en/category.php?mcat_id=28"
+  },
+  {
+    date: "2026-12-02",
+    tag: "uae",
+    tagLabel: "UAE",
+    title: "Five new off-plan launches open in December — four in Dubai, one in Ras Al Khaimah, from AED 683,000",
+    summary: "The UAE's off-plan market recorded five new project launches as of 2 December 2026, including four developments in Dubai and one in Ras Al Khaimah, per DXB Rest. Two projects are accepting expressions of interest and three are open for sale, with starting prices from AED 683,000 for Celeste by Meraki in Dubai to AED 13.4 million for Bayside Villas in Mina Al Arab, Ras Al Khaimah. Leos Development also opened sales for Leos Royal in Dubai from AED 3.62 million.",
+    takeaway: "December opens with fresh stock across three price bands — compare each launch price per sq ft against the area's registered sold prices, and confirm the escrow account and refund terms before paying any expression of interest.",
+    source: "DXB Rest",
+    url: "https://www.dxbrest.ae/en/category.php?mcat_id=28"
+  },
+  {
     date: "2026-12-02",
     tag: "dubai",
     tagLabel: "Dubai",
@@ -183,26 +203,4 @@ const NEWS_ITEMS = [
     source: "Khaleej Times (Wynn Al Marjan Island)",
     url: "https://www.khaleejtimes.com/uae/rak-wynn-al-marjan-island-43-metre-superyacht-events-2027?amp=1"
   },
-  {
-    date: "2026-11-24",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Nakheel launches 216 waterfront homes at Palm Central Private Residences on Palm Jebel Ali",
-    summary: "Nakheel has launched 216 new waterfront homes at Palm Central Private Residences on Palm Jebel Ali, announced on 24 November 2026. The homes sit in three stepped buildings overlooking the Cove waterway between Fronds C and D, covering one- to five-bedroom apartments, four-bedroom duplex townhouses and five-bedroom penthouses. This is the third release at Palm Central, after 212 homes in October 2025 and 222 in June 2026, bringing the project to 650 homes; the first Palm Jebel Ali villas are due for phased handover from early 2027.",
-    takeaway: "Palm Jebel Ali keeps building toward its first handovers in early 2027 — with no prices published for this release, compare any price list per sq ft against recent Palm Jebel Ali sold prices and confirm the escrow account before booking.",
-    source: "Gulf News (Nakheel)",
-    url: "https://gulfnews.com/amp/story/business%2Fproperty%2Fnakheel-launches-216-waterfront-homes-on-palm-jebel-ali-1.500759089"
-  },
-  {
-    date: "2026-11-24",
-    tag: "rak",
-    tagLabel: "Ras Al Khaimah",
-    title: "Dara Properties buys 50,000 sq ft plot at RAK Central for a 27-storey tower — ~350 homes, due Q4 2027",
-    summary: "Marjan, the master developer of freehold property in Ras Al Khaimah, has agreed a deal with Dara Properties for a 50,000 sq ft plot at RAK Central, its newest mixed-use destination, reported on 24 November 2026. Dara will build a 27-floor residential tower of around 350 studios and one- to three-bedroom apartments, with commercial and retail space, scheduled for completion in Q4 2027. It is Dara's first project in Ras Al Khaimah. RAK Central's masterplan includes 3 million sq ft of office space, more than 4,000 homes and four hotels.",
-    takeaway: "RAK Central keeps pulling new developers in — for off-plan buyers, the Q4 2027 handover is close enough to judge on the developer's delivery record, so compare any price per sq ft against Mina Al Arab's recent sold prices.",
-    source: "Gulf Construction Online (Marjan)",
-    url: "https://gulfconstructiononline.com/ArticleTA/294947/dara-properties-in-deal-with-marjan-to-buy-prime-rak-plot-"
-  },
 ];
-
-
