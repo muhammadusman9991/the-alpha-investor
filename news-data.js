@@ -45,6 +45,16 @@ const NEWS_ITEMS = [
   },
   {
     date: "2026-12-01",
+    tag: "abudhabi",
+    tagLabel: "Abu Dhabi",
+    title: "Abu Dhabi logs 2,246 home sales in November — up 11.7% year on year, off-plan 84% of deals",
+    summary: "Abu Dhabi registered 2,246 home sales in November 2026, up 11.7% on November 2025, worth AED 8.37 billion, per Prop971 Research from ADREC registered sales, published 1 December 2026. The median price was AED 1,745 per sq ft, up 13.9% on the year, and off-plan homes were 84.0% of sales — up 13.4 points on a year earlier. By contrast Dubai registered 8,543 sales in the same month, down 48.3% year on year.",
+    takeaway: "Abu Dhabi is growing while Dubai's monthly volume cools — for off-plan buyers, the emirate and the district matter more than the national headline, so compare any project against its own area's registered sales.",
+    source: "Prop971 Research (ADREC data)",
+    url: "https://www.prop971.com/research/monthly/nov-2026"
+  },
+  {
+    date: "2026-12-01",
     tag: "dubai",
     tagLabel: "Dubai",
     title: "Azizi opens December offers — up to 20% off selected projects, DLD waivers and a new 25/75 plan at Azizi Venice",
@@ -193,14 +203,5 @@ const NEWS_ITEMS = [
     source: "Dubai Property Post (DLD study)",
     url: "https://www.dubaipropertypost.com/dubai-study-projects-365000-new-homes-by-2030/"
   },
-  {
-    date: "2026-11-24",
-    tag: "rak",
-    tagLabel: "Ras Al Khaimah",
-    title: "Wynn Al Marjan Island to launch 43-metre superyacht for weddings and events when the resort opens in 2027",
-    summary: "Wynn Al Marjan Island will introduce a 43.2-metre superyacht, named Natural 9, to host weddings, private celebrations and corporate events when the resort opens in 2027, Khaleej Times reported on 24 November 2026. The yacht will be based at Wynn Marina, accommodating up to 150 guests while docked, and will sit near Coral Court, the resort's dedicated events centre with a column-free Grand Ballroom. Wynn Resorts says the 1,530-room resort, budgeted at about US$5.7 billion, is currently expected to open in September 2027.",
-    takeaway: "Another piece of Wynn's events infrastructure is taking shape ahead of the September 2027 opening — for RAK off-plan buyers it supports the tourism case for Al Marjan Island, but judge any project on its handover date and sold prices per sq ft, not the resort alone.",
-    source: "Khaleej Times (Wynn Al Marjan Island)",
-    url: "https://www.khaleejtimes.com/uae/rak-wynn-al-marjan-island-43-metre-superyacht-events-2027?amp=1"
-  },
 ];
+
