@@ -4,6 +4,16 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    date: "2026-12-05",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Dubai Metro Blue Line reaches 29% completion — opening targeted for September 2029",
+    summary: "Dubai's Roads and Transport Authority says the Metro Blue Line reached 29% completion in November 2026, per Vartur on 5 December 2026. The 30 km line will have 14 stations and cost AED 20.5 billion, with opening targeted for September 2029. The line will serve Dubai Silicon Oasis, where the RTA has scheduled the Silicon Oasis Metro Station to open on 9 September 2029, beside Aldar's new The Grounds community.",
+    takeaway: "A 2029 rail opening is a real catalyst for east Dubai off-plan buyers — but judge any project on its own registered sold prices per sq ft and its handover date, not the station map alone.",
+    source: "Vartur (RTA)",
+    url: "https://vartur.ae/en/news/"
+  },
+  {
     date: "2026-12-04",
     tag: "uae",
     tagLabel: "UAE",
@@ -12,6 +22,16 @@ const NEWS_ITEMS = [
     takeaway: "Transaction value is still growing strongly in Abu Dhabi even as Dubai's monthly volume cools — for off-plan buyers, the emirate and the district matter more than the national headline, so compare any project against its own area's registered sales.",
     source: "DXB Rest (Peak Trust Global Real Estate)",
     url: "https://www.dxbrest.ae/en/category.php?mcat_id=28"
+  },
+  {
+    date: "2026-12-02",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Aldar's The Grounds goes on sale — 1,081 townhouses and villas from AED 2.65m, 5% down",
+    summary: "Aldar and Dubai Holding have put Phase 1 of The Grounds, their new vitality community beside Dubai Silicon Oasis, on sale, per Rigel Properties on 2 December 2026. The first release holds 1,081 townhouses and villas, with three-bedroom townhouses from AED 2,650,000, four-bedroom townhouses from AED 3,400,000 and four-bedroom twin villas from AED 4,500,000, on a 60/40 payment plan with 5% on booking. The wider masterplan covers about 4 million sq m, with around 7,000 townhouses and up to 5,000 apartments planned over five to six years at a gross development value of AED 30 billion.",
+    takeaway: "A 5% booking payment is the lowest entry Aldar has offered in Dubai, but no handover date has been announced — confirm it, the escrow account and the price per sq ft against nearby registered townhouse sales before reserving.",
+    source: "Rigel Properties (Aldar / Dubai Holding)",
+    url: "https://rigelpropertiesdubai.com/en/dubai-gundem"
   },
   {
     date: "2026-12-02",
@@ -182,26 +202,6 @@ const NEWS_ITEMS = [
     takeaway: "Fewer deals but a higher median price per sq ft — a steadier market where the specific project's sold prices matter more than the headline, so negotiate on the building's own registered sales.",
     source: "Continental Club (DLD data)",
     url: "https://continentalclub.ae/dubai-property-market-weekly-report/"
-  },
-  {
-    date: "2026-11-25",
-    tag: "abudhabi",
-    tagLabel: "Abu Dhabi",
-    title: "Aldar and Ennismore launch The Hoxton Homes on Saadiyat — the brand's first residences worldwide",
-    summary: "Aldar and Ennismore have launched The Hoxton Homes Abu Dhabi Saadiyat, the hotel brand's first collection of private residences anywhere in the world, announced on 23 November 2026 and reported by Realty Today on 25 November 2026. The nearly 100 one- and two-bedroom apartments sit inside NOMA, Aldar's new 88,000 sq m creative neighbourhood in the Saadiyat Cultural District, alongside Abu Dhabi's first Hoxton hotel with more than 170 rooms. No prices or sales date have been disclosed; the Guggenheim Abu Dhabi opens on the same island on 11 December.",
-    takeaway: "A lifestyle brand's first residences add a different kind of branded stock to Saadiyat — with no prices published, wait for the official price list and compare per sq ft against Saadiyat's recent registered sales before reserving.",
-    source: "Realty Today (Aldar / Ennismore)",
-    url: "https://www.realtytoday.com/articles/115522/20261125/hoxton-checks-branded-residential-first-time-nearly-100-homes-abu-dhabis-new-arts-quarter.htm"
-  },
-  {
-    date: "2026-11-25",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "DLD study projects 365,000 new homes by 2030 — residential occupancy at 97%",
-    summary: "A Dubai Land Department study projects the development of 365,000 new residential units by 2030, alongside about 1.1 million square metres of office and retail space, reported on 25 November 2026. The findings were approved by Dubai's Executive Council on 10 November under the Real Estate Sector Strategy 2033, and the study put residential occupancy at 97%, retail at 98% and office at 94%. The statement gave no breakdown by neighbourhood, housing type or year of delivery, and projected units are not completed homes — delivery depends on individual projects.",
-    takeaway: "High occupancy today, big supply coming — the two facts pull in opposite directions, so for off-plan buyers the handover year and the district's own sold prices matter more than the emirate-wide headline.",
-    source: "Dubai Property Post (DLD study)",
-    url: "https://www.dubaipropertypost.com/dubai-study-projects-365000-new-homes-by-2030/"
   },
 ];
 
