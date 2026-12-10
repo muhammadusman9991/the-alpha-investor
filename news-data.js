@@ -4,6 +4,96 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    date: "2026-12-09",
+    tag: "abudhabi",
+    tagLabel: "Abu Dhabi",
+    title: "Modon launches Equinox Residences at AlMarkaz ADGM — first homes from AED 3.1m, private sales 14 December",
+    summary: "Modon launched Equinox Residences on 9 December 2026, the first residential release at its AlMarkaz ADGM masterplan in central Abu Dhabi, per Impala Real Estate's launch report checked on 10 December 2026. One-bedroom residences start at AED 3.1 million and two-bedrooms at AED 4.9 million, on a 40/60 payment plan with 5% on booking and 60% on handover in September 2030. Private sales in Abu Dhabi open on 14 December 2026, with 30 to 35% of the inventory being released in this launch.",
+    takeaway: "The first homes in a new financial district carry first-mover pricing at about AED 3,076–3,238 per sq ft — compare that against Al Maryah and Al Reem registered sold prices, and confirm ownership terms and service charges before paying an EOI.",
+    source: "Impala Real Estate (Modon)",
+    url: "https://impalarealestate.com/projects/equinox-residences-abu-dhabi/"
+  },
+  {
+    date: "2026-12-09",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Dubai records 2,444 sales worth AED 6.3bn in 1–9 December — 62% off-plan, median AED 1.15m",
+    summary: "Dubai Land Department registered 2,444 property sales worth AED 6.3 billion from 1 to 9 December 2026, per DataDXB's reading of DLD records. Off-plan deals were 62% of sales (1,509 of 2,444), homes accounted for 2,243 sales worth AED 4.5 billion, and the median home price was AED 1,150,000 at AED 1,714 per sq ft. Sama Al Jadaf led by volume with 283 sales, followed by Jaddaf Waterfront with 162.",
+    takeaway: "Off-plan still carries most of Dubai's volume into mid-December, but its share has eased from 70% in the first week — judge any project on its district's registered median price per sq ft over a full month, not a nine-day sample.",
+    source: "DataDXB (DLD data)",
+    url: "https://datadxb.com/data/sales/2026-12"
+  },
+  {
+    date: "2026-12-08",
+    tag: "abudhabi",
+    tagLabel: "Abu Dhabi",
+    title: "Modon unveils AlMarkaz ADGM — 14,000+ homes in central Abu Dhabi with a planned 30-minute rail link to DIFC",
+    summary: "Modon Holding announced AlMarkaz ADGM on 7 December 2026, a 1.3 million sq m masterplan in the centre of Abu Dhabi city, reported by Gulf News on 8 December 2026. The three-district plan includes more than 14,000 homes for over 50,000 residents, seven hotels and resorts led by the UAE's first Equinox hotel and branded residences, and workplaces for more than 40,000 people across over 2,000 company headquarters. AlMarkaz Station on Etihad Rail's planned high-speed line would connect the site to Dubai International Financial Centre in 30 minutes, following the groundbreaking of the 120,000 sq m L'IMAD Towers anchor.",
+    takeaway: "A financial-district masterplan with a rail station is a long-term demand catalyst for central Abu Dhabi — but no homes are on sale yet, so wait for the first release's prices, ownership terms and handover dates before judging it as an investment.",
+    source: "Gulf News (Modon Holding)",
+    url: "https://gulfnews.com/uae/abu-dhabi/etihad-rail-link-to-chop-abu-dhabi-to-dubai-transit-down-to-30-minutes-thanks-to-almarkaz-adgm-megaproject-1.500775053"
+  },
+  {
+    date: "2026-12-08",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "DAMAC's Lilac at DAMAC Hills opens bookings 9 December — studios from AED 720K, 50/50 plan, DLD fee waived",
+    summary: "Expressions of interest for Lilac at DAMAC Hills closed on 8 December 2026 and bookings open on 9 December, per Direct Deal UAE. The DAMAC Properties launch combines studio and one-bedroom apartments with two- and three-bedroom townhouses around golf views and park access in the established DAMAC Hills community, with studios from AED 720,000 and handover expected in June 2030. The payment plan is 50/50 — 15% on booking, 35% during construction including monthly payments from AED 1,850, and 50% on handover — with the 4% DLD registration fee currently waived, subject to developer confirmation at booking.",
+    takeaway: "Entry into a running golf community with half the price deferred to 2030 is a clear offer — but compare the studio price per sq ft against DAMAC Hills' registered resale prices, and get the DLD waiver confirmed in writing on the booking form.",
+    source: "Direct Deal UAE (DAMAC Properties)",
+    url: "https://directdealuae.com/projects/lilac-at-damac-hills"
+  },
+  {
+    date: "2026-12-07",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Nakheel opens EOIs for The Beach Collection on Palm Jebel Ali's Frond J — 5 and 6-bed beachfront villas from AED 26.03m",
+    summary: "Nakheel has opened expressions of interest on The Beach Collection, beachfront villas on Frond J of Palm Jebel Ali, per Houman Jalouti on 7 December 2026. Five villa designs by four architecture practices are offered, with five- and six-bedroom villas from AED 26.03 million on a 20/50/30 payment plan and completion in March 2030. The villas are about 7,700 to 8,300 sq ft on plots of 7,377 to 8,366 sq ft, at roughly AED 3,130 to AED 3,370 per sq ft.",
+    takeaway: "Palm Jebel Ali is moving from infrastructure to luxury product — but the floor plans say pools and landscaping are not included, so price the villa plus the pool, and compare the per-sq-ft figure with Palm Jumeirah's registered sold prices before reserving.",
+    source: "Houman Jalouti (Nakheel / Reelly)",
+    url: "https://hoomanjt.com/articles/palm-jebel-ali-frond-j-beach-collection/"
+  },
+  {
+    date: "2026-12-07",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Dubai records 1,796 sales worth AED 4.4bn in the first week of December — 70% off-plan",
+    summary: "Dubai Land Department registered 1,796 property sales worth AED 4.4 billion from 1 to 7 December 2026, per DataDXB's reading of DLD records, published 7 December 2026. Off-plan deals were 70% of sales (1,266 of 1,796), the median home price was AED 1,176,896, and the median price was AED 1,753 per sq ft. Homes accounted for 1,641 sales worth AED 3.4 billion, with commercial deals and land making up the rest.",
+    takeaway: "December's first week is running at the same off-plan-led pace as the start of the month — but a week's registrations are a small sample, so judge any project on its district's registered median price per sq ft over a full month, not a single week.",
+    source: "DataDXB (DLD data)",
+    url: "https://datadxb.com/data/sales/2026-12"
+  },
+  {
+    date: "2026-12-06",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Dubai opens December with 1,021 sales worth AED 2.6bn in four days — 71% off-plan",
+    summary: "Dubai Land Department registered 1,021 property sales worth AED 2.6 billion in the first four days of December 2026 (1–4 Dec), per DataDXB's reading of DLD records, published 6 December 2026. Off-plan deals were 71% of sales (720 of 1,021), the median home price was AED 1,169,300, and the median price was AED 1,784 per sq ft. Homes accounted for 918 sales worth AED 2.0 billion, with commercial deals and land making up the rest.",
+    takeaway: "December is opening with off-plan still carrying the market — but four days is a small sample, so judge any project on its district's registered median price per sq ft over a full month, not a single week's registrations.",
+    source: "DataDXB (DLD data)",
+    url: "https://datadxb.com/data/sales/2026-12"
+  },
+  {
+    date: "2026-12-05",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Three new Dubai South launches in a week — ZāZEN Acacia from AED 1.07m, Celeste from AED 683K",
+    summary: "Dubai South recorded three new off-plan launches in the first week of December 2026, per Homes.me on 7 December 2026. ZāZEN Acacia Residences, a 48-home low-rise by ZāZEN Properties, listed on 5 December from AED 1,070,000 on a 10/20/70 plan, with DLD project 4376 showing construction from 1 May 2026 and completion declared for 30 November 2027. Celeste by Meraki listed on 2 December from AED 683,000 on a 40/60 plan with handover in Q4 2029, and Loriza by Zoya listed the same day from AED 1,120,000 with 55% post-handover.",
+    takeaway: "Dubai South's entry tickets stay among the lowest in the city, with long post-handover plans — but compare each launch price per sq ft against the area's registered median of about AED 1,650, and confirm the escrow account before paying.",
+    source: "Homes.me (DLD data)",
+    url: "https://homes.me/dubai/dubai-south"
+  },
+  {
+    date: "2026-12-05",
+    tag: "rak",
+    tagLabel: "Ras Al Khaimah",
+    title: "Ardee Views launches in Ras Al Khaimah — from AED 888K with 50% paid after handover",
+    summary: "Ardee Views, a new Ardee development in Ras Al Khaimah, listed on 5 December 2026 from AED 888,000 on a 40/10/50 payment plan with handover in December 2029, per Homes.me on 7 December 2026. Ras Al Khaimah now has 59 off-plan projects with a handover still ahead, from 31 developers, with starting prices from AED 550,000 to AED 17 million. RAK Properties' Bayside Villas in Mina Al Arab also listed on 1 December from AED 13.4 million.",
+    takeaway: "RAK keeps adding stock at entry prices well below Dubai's coastal launches — but the emirate's resale depth is thinner, so check the project's own registered sales and the post-handover plan terms before booking.",
+    source: "Homes.me",
+    url: "https://homes.me/ras-al-khaimah"
+  },
+  {
     date: "2026-12-05",
     tag: "dubai",
     tagLabel: "Dubai",
@@ -112,96 +202,5 @@ const NEWS_ITEMS = [
     takeaway: "Weekly value is climbing again after a dip — but a week's total is a mix of deal sizes, not a price signal, so judge any off-plan project on its district's registered median price per sq ft and the escrow account before booking.",
     source: "Dubai Property Post (DLD dashboard)",
     url: "https://www.dubaipropertypost.com/dubai-property-transactions-tracker/"
-  },
-  {
-    date: "2026-11-28",
-    tag: "abudhabi",
-    tagLabel: "Abu Dhabi",
-    title: "Eagle Hills launches The Harbour at Ramhan Marina — 88 waterfront apartments, 1BR from AED 2.7m",
-    summary: "Eagle Hills has opened expressions of interest for The Harbour, the first apartment building at Ramhan Marina on Ramhan Island, Abu Dhabi, with the sales launch on 28–29 November 2026, per launch notices to agents reported by Luxwell Real Estate. The building holds 88 one-, two- and three-bedroom apartments around an infinity pool at the water's edge, with one-bedroom homes from AED 2,698,888 on Eagle Hills' indicative November price list. Expected handover is December 2028 (indicative), and Ramhan Island's masterplan includes around 1,060 villas, about 900 marina apartments, a 120-key hotel and 120 serviced residences.",
-    takeaway: "A first release on a new island means early pricing — but the price list and payment plan are still marked indicative, so confirm the final figures and the December 2028 handover in the Sale and Purchase Agreement before reserving.",
-    source: "Luxwell Real Estate (Eagle Hills)",
-    url: "https://www.luxwellrealestate.com/post/the-harbour-ramhan-marina-eagle-hills-abu-dhabi-launch"
-  },
-  {
-    date: "2026-11-27",
-    tag: "abudhabi",
-    tagLabel: "Abu Dhabi",
-    title: "Aldar sells Dh900m+ at Canopies Sanctuary on Yas Island — 67% of buyers expats and overseas",
-    summary: "Aldar Properties generated more than Dh900 million (US$245 million) in sales at the launch of The Canopies Sanctuary at Yas Point, announced on 27 November 2026. First-time Aldar buyers made up 77% of customers, while expatriate residents and overseas buyers accounted for 67% of sales, with the UAE, UK, India, Brazil and the Netherlands the biggest markets by volume. The project sits in Aldar's Dh6 billion Yas Point waterfront destination, and Abu Dhabi recorded 38,483 property transactions worth Dh171.26 billion in the first nine months of 2026, up 76.1% in value year on year, per the Abu Dhabi Real Estate Centre.",
-    takeaway: "A launch selling Dh900m with two-thirds overseas buyers is real demand, not brochure talk — but compare any price per sq ft against Yas Island's recent registered sales, and check the payment plan and escrow account before reserving.",
-    source: "The National (Aldar / ADREC)",
-    url: "https://www.thenationalnews.com/business/property/2026/11/27/aldar-generates-more-than-dh900-million-in-home-sales-from-yas-island-project/?utm_source=twitter&utm_medium=socialsharebtn&related=TheNatWorld,NationalComment,LifeNationalUAE,NatSportUAE&via=TheNationalNews"
-  },
-  {
-    date: "2026-11-27",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Nakheel awards AED 1.4bn+ contract for 176 Palm Jebel Ali villas — 24 months to build",
-    summary: "Nakheel has awarded Ginco General Contracting a construction contract worth more than AED 1.4 billion for 176 villas on Palm Jebel Ali, reported on 27 November 2026. The contract covers 128 Beach Villas and 48 Coral Villas on Fronds A to D, with construction expected to take 24 months from the start of work, per a Dubai Media Office announcement on 26 November. It follows an April 2026 award for 544 villas across Fronds A to F, and comes as Nakheel released 216 more waterfront homes at Palm Central on the same island.",
-    takeaway: "A signed construction contract is stronger than a launch brochure — Palm Jebel Ali is moving from renders to cranes, but for off-plan buyers the check stays the same: price per sq ft against the island's recent sold prices and the escrow account before booking.",
-    source: "Dubai Property Post (Dubai Media Office)",
-    url: "https://www.dubaipropertypost.com/nakheel-awards-aed1-4bn-plus-contract-for-176-palm-jebel-ali-villas/"
-  },
-  {
-    date: "2026-11-26",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Dubai registers 8,238 sales worth AED 18.3bn in November so far — off-plan 62% of deals",
-    summary: "Dubai Land Department registrations to 26 November 2026 show 8,238 residential sales worth AED 18.3 billion, per McCone Properties' reading of the DLD register. Off-plan accounted for 5,099 deals (62%) against 3,139 completed homes, and a completed home changed hands at a median AED 1.53 million, AED 1,464 per sq ft — 3% more per sq ft than in November 2025. Jumeirah Village Circle was the busiest community with 654 sales, and the dearest home registered was an AED 85 million off-plan seven-bedroom at Como Residences, Palm Jumeirah.",
-    takeaway: "Off-plan is still carrying nearly two-thirds of Dubai's deals even in a calmer month — for buyers, the signal is steady demand with room to negotiate, so judge each project on its district's registered median price per sq ft, not the launch brochure.",
-    source: "McCone Properties (DLD data)",
-    url: "https://www.mcconeproperties.com/reports/2026-11"
-  },
-  {
-    date: "2026-11-26",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Dubai logs 721 transactions worth AED 2.62bn in a day — off-plan 240 deals worth AED 619m",
-    summary: "Dubai's land registry recorded 721 transactions worth AED 2.62 billion on 26 November 2026, per Dubai Land Department data reported by BeBlurt. Of those, 444 were sales worth AED 1.41 billion, and off-plan accounted for 240 deals worth AED 619 million, with 230 mortgages registered the same day. Over the ten days to 26 November, DLD open data shows 5,399 transactions worth AED 17.1 billion, with Jumeirah Village Circle the most active area at 523 deals.",
-    takeaway: "Daily volume is holding up even as the market cools — for off-plan buyers, steady registry activity means negotiating room, so judge each project on its district's registered median price per sq ft, not the launch brochure.",
-    source: "BeBlurt (DLD data)",
-    url: "https://BeBlurt.com/photo/@theeone/dubai-real-estate-sales-report-26-nov-2026"
-  },
-  {
-    date: "2026-11-26",
-    tag: "uae",
-    tagLabel: "UAE",
-    title: "National Day off-plan offers: DLD waivers and rebates across Sobha, Danube, DAMAC, Azizi and Binghatti",
-    summary: "Developers are running National Day season offers ahead of 2 December, per a verified-offers guide updated on 26 November 2026. Sobha Realty offers a 60/40 plan with the 4% DLD fee waived across all projects since 1 November; Danube offers a 10% rebate on its 30/70 plan or a 4% DLD waiver on its 1% monthly plan; DAMAC offers 15% down with the DLD fee waived on selected apartments, with Sorrento at DAMAC Lagoons from AED 730,000; Azizi gives an extra 4% discount across projects since 2 November; and Binghatti has opened expressions of interest for The Arts District with a 7% discount.",
-    takeaway: "A waiver is only worth something if the price itself is right — compare the discounted price per sq ft against the project's registered sold prices before the offer deadline, and confirm the waiver in writing on the booking form.",
-    source: "UAE Off-Plan (developer announcements)",
-    url: "https://uae-offplan.com/blog/real-estate/national-day-2026-dubai-off-plan-offers"
-  },
-  {
-    date: "2026-11-25",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Nakheel opens EOIs today for 15 beach villas on Palm Jebel Ali's Frond J",
-    summary: "Nakheel's expressions of interest for Frond J - The Beach Collection on Palm Jebel Ali open today, Thursday 26 November 2026 at 12:00 PM, per the developer feed logged on 25 November 2026. The release comprises just 15 five- and six-bedroom beach villas, with a minimum EOI deposit of AED 100,000 per villa and allocation on a first-paid, first-served basis. Broker briefings put prices from about AED 26 million on a 20/50/30 payment plan, with handover estimated in March 2030 — those figures are broker-reported, not yet published by Nakheel.",
-    takeaway: "Fifteen villas means allocation goes to whoever pays first — before the AED 100K EOI, check the refund terms, the price per sq ft and the escrow account, and treat broker-reported prices as unconfirmed until Nakheel publishes them.",
-    source: "Mitchells Commercial Realty (developer feed)",
-    url: "https://www.mitchellscommercialrealty.com/developer-news?day=2026-11-18"
-  },
-  {
-    date: "2026-11-25",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Binghatti launches The Arts District in Al Rowaiyah — studios from AED 525,000, EOI opens 28 November",
-    summary: "Binghatti has launched The Arts District, a new residential district in Al Rowaiyah First, Dubai, per the developer feed logged on 25 November 2026. Studios start from AED 525,000, one-bedrooms from AED 850,000 and two-bedrooms from AED 1,300,000, on a 60/40 payment plan with 10% on booking. Completion is set for Q4 2028, expressions of interest open on 28 November, and the official unveiling is scheduled for January 2027.",
-    takeaway: "Entry prices look low, but the project is pre-unveiling — compare any price per sq ft against Al Rowaiyah and Dubailand sold prices, and confirm the escrow account before the 28 November EOI.",
-    source: "Mitchells Commercial Realty (developer feed)",
-    url: "https://www.mitchellscommercialrealty.com/developer-news?day=2026-11-18"
-  },
-  {
-    date: "2026-11-25",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Dubai logs 2,222 sales worth AED 4.83bn in a week — off-plan 62% of deals, median price up 2.3%",
-    summary: "Dubai registered 2,222 apartment and villa sales worth AED 4.83 billion in the week from 18 to 24 November 2026, per Dubai Land Department data reported by Continental Club on 25 November 2026. Off-plan accounted for 62.2% of deals, and the median price per square metre was AED 19,145, up 2.3% on the previous week, even as deal count eased 2.9% and total value fell 8.3%. Jumeirah Village Circle was the most active area with 198 deals, followed by Business Bay with 134.",
-    takeaway: "Fewer deals but a higher median price per sq ft — a steadier market where the specific project's sold prices matter more than the headline, so negotiate on the building's own registered sales.",
-    source: "Continental Club (DLD data)",
-    url: "https://continentalclub.ae/dubai-property-market-weekly-report/"
-  },
+  }
 ];
-
