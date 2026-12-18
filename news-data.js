@@ -4,6 +4,56 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    date: "2026-12-17",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Dubai resale discounts narrow to 4.5–9% in November — Property Finder",
+    summary: "Dubai resale buyers typically paid 4.5% to 9% below the last asking price in November 2026, according to Property Finder's latest market report, reported by Khaleej Times on 17 December 2026. That is narrower than the 6% to 12% discounts seen in May and June 2026 and close to February's 4% to 8% range. Resale transactions were 4,921 in November, down 7% month on month but 27% above the May low, while Dubai registered 58,995 residential rental contracts in November, 6% more than in February.",
+    takeaway: "Narrower discounts suggest sellers face less pressure than in the summer, not that prices are rising everywhere — compare any off-plan price per sq ft with registered resale prices in the same district before booking.",
+    source: "Khaleej Times (Property Finder)",
+    url: "https://www.khaleejtimes.com/business/dubai-property-discounts-settle-at-45-9-per-cent-as-buyers-return"
+  },
+  {
+    date: "2026-12-17",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "IRTH and Rove launch Rove Home The Greens — 201 furnished homes, handover December 2029",
+    summary: "IRTH Group and Rove Hotels launched Rove Home The Greens on 17 December 2026, reported by OffPlan Insider on 18 December 2026 citing TradeArabia. The building holds 201 fully furnished one- and two-bedroom apartments in The Greens, Emirates Living, with handover expected in December 2029. Under the companies' Managed Living model, Rove runs the building and owners choose one of three pathways for how the home is managed and let; prices, sizes and the payment plan are on request.",
+    takeaway: "A managed, furnished product in an established community suits hands-off landlords, but the three pathways change what an owner pays and receives — get the full terms and compare the price with similar Greens resale homes before booking.",
+    source: "OffPlan Insider (TradeArabia / IRTH and Rove)",
+    url: "https://offplaninsider.com/news/irth-rove-home-the-greens-launch-201-furnished-homes-managed-living/"
+  },
+  {
+    date: "2026-12-16",
+    tag: "abudhabi",
+    tagLabel: "Abu Dhabi",
+    title: "Modon sells out Equinox Residences Abu Dhabi in hours — 225 homes, AED 1bn in sales",
+    summary: "Modon announced on 16 December 2026 that Equinox Residences Abu Dhabi, the first residential offering at its AlMarkaz ADGM masterplan, sold out within a few hours of going on sale, generating AED 1 billion in sales, reported by Gulf News. The 31-storey tower holds 225 residences beside the UAE's first Equinox Hotel and steps from Etihad Rail's planned AlMarkaz Station. AlMarkaz ADGM is planned for more than 14,000 homes and workplaces for more than 40,000 people, with a planned 30-minute rail link to Dubai International Financial Centre.",
+    takeaway: "A first-release sellout shows demand for this district, not that resale prices will rise — with more than 14,000 homes planned at AlMarkaz, judge later releases on price per sq ft against registered Abu Dhabi sales and confirmed handover dates.",
+    source: "Gulf News (Modon)",
+    url: "https://gulfnews.com/amp/story/business%2Fproperty%2Fequinox-residences-abu-dhabi-sells-out-with-dh1-billion-sales-1.500785265"
+  },
+  {
+    date: "2026-12-16",
+    tag: "uae",
+    tagLabel: "UAE",
+    title: "Abu Dhabi branded-home sales up 316% to over AED 12.1bn in Jan–Sep 2026 — CBRE; Dubai down 55%",
+    summary: "CBRE Middle East released its UAE Branded Residence Report 2026 on 16 December 2026, reported by OffPlan Insider on 17 December 2026. Abu Dhabi branded sales rose 195% by volume to 1,750 homes and 316% by value to more than AED 12.1 billion in January to September 2026, with about 97% sold off-plan, while Dubai recorded 4,109 sales worth AED 21.7 billion, down 42% by volume and 55% by value. About 53,000 more branded homes are due across Dubai, Abu Dhabi and Ras Al Khaimah by 2031, including about 10,900 in Ras Al Khaimah from 2027 to 2030.",
+    takeaway: "Branded homes carry a large premium — about 65% in Dubai and about 83% over standard off-plan in Abu Dhabi per CBRE — so compare any branded unit with similar non-branded homes nearby and check service charges before paying for the name.",
+    source: "OffPlan Insider (CBRE Middle East)",
+    url: "https://offplaninsider.com/news/cbre-uae-branded-residences-2026-abu-dhabi-sales-up-316-percent/"
+  },
+  {
+    date: "2026-12-16",
+    tag: "rak",
+    tagLabel: "Ras Al Khaimah",
+    title: "Ras Al Khaimah's new off-plan law strengthens buyer protections — escrow controls and area-shortfall compensation",
+    summary: "Pinsent Masons analysed Ras Al Khaimah Law No. 10 of 2026 on the Regulation of Real Estate Development on 16 December 2026; the law replaces the 2023 regime and applies across the emirate, including its economic free zones. It tightens controls on project escrow accounts, requires developers to compensate buyers where the actual area is more than 5% smaller than in the sale documents, sets up a judicial committee for stalled or cancelled projects, and retains the requirement for developers to fund at least 20% of construction costs from their own resources. It also revises purchaser-default remedies, with prescribed limits on what developers may retain and deadlines for refunds.",
+    takeaway: "Stronger escrow and refund rules are good news for RAK off-plan buyers, but default still carries prescribed deductions — read the default and refund clauses in any SPA before signing, and confirm the project's escrow arrangements in writing.",
+    source: "Pinsent Masons",
+    url: "https://www.pinsentmasons.com/out-law/analysis/rak-real-estate-law-review-project-financing"
+  },
+  {
     date: "2026-12-15",
     tag: "dubai",
     tagLabel: "Dubai",
@@ -152,55 +202,5 @@ const NEWS_ITEMS = [
     takeaway: "Off-plan still carries most of Dubai's volume in December, though its share is below the 70% seen in the first week — judge any project on its district's registered median price per sq ft over a full month, not an eleven-day sample.",
     source: "DataDXB (DLD data)",
     url: "https://datadxb.com/data/sales/2026-12"
-  },
-  {
-    date: "2026-12-10",
-    tag: "abudhabi",
-    tagLabel: "Abu Dhabi",
-    title: "IMKAN launches Marsa View Residences on Al Reem Island — 232 waterfront homes, completion Q1 2030",
-    summary: "IMKAN announced Marsa View Residences on 10 December 2026, a 27-storey waterfront tower in its Makers District on Al Reem Island, Abu Dhabi, reported by WAM. The tower holds 232 one- to four-bedroom apartments overlooking Saadiyat Cultural District, with direct beach access, ground-floor retail and dining, and is the first of three planned towers in the development. Construction is scheduled to begin in Q1 2027, with completion anticipated in Q1 2030; broker listings quote one-bedrooms from AED 1.75 million on a 40/60 payment plan, which IMKAN has not published on its own project page.",
-    takeaway: "A small 232-home tower in an established district is a cleaner Abu Dhabi entry than a mega-masterplan — but confirm the price list, payment plan and handover date in the sales offer, and compare the price per sq ft against Al Reem's registered sold prices before booking.",
-    source: "WAM (IMKAN)",
-    url: "https://www.uaenews.net/news/279495360/imkan-expands-abu-dhabi-makers-district-masterplan-with-launch-of-marsa-view-residences"
-  },
-  {
-    date: "2026-12-09",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "H&H introduces Sunrise Valley in Nad Al Sheba — 690 villas and residential plots near Meydan",
-    summary: "H&H introduced Sunrise Valley on 9 December 2026, a master-planned residential community in Nad Al Sheba along Al Ain Dubai Road, reported by MENAFN. The community comprises 690 villas and residential plots across four residential districts around a central park, with three- and five-bedroom villas designed by Studio MK27, close to Nad Al Sheba Gardens and Meydan. H&H's announcement did not publish prices, a payment plan or a handover date; launch quotes reported elsewhere put three-bedroom villas from about AED 5 million.",
-    takeaway: "New villa supply near Meydan is worth watching, but with no official price list or handover date yet, wait for H&H's published terms and compare the price per sq ft against Nad Al Sheba Gardens' registered sold prices before paying any expression of interest.",
-    source: "MENAFN (H&H)",
-    url: "https://menafn.com/1112092492/HH-Introduces-Sunrise-Valley-A-Community-Designed-Around-The-Rhythms-Of-Everyday-Life"
-  },
-  {
-    date: "2026-12-09",
-    tag: "abudhabi",
-    tagLabel: "Abu Dhabi",
-    title: "Modon launches Equinox Residences at AlMarkaz ADGM — first homes from AED 3.1m, private sales 14 December",
-    summary: "Modon launched Equinox Residences on 9 December 2026, the first residential release at its AlMarkaz ADGM masterplan in central Abu Dhabi, per Impala Real Estate's launch report checked on 10 December 2026. One-bedroom residences start at AED 3.1 million and two-bedrooms at AED 4.9 million, on a 40/60 payment plan with 5% on booking and 60% on handover in September 2030. Private sales in Abu Dhabi open on 14 December 2026, with 30 to 35% of the inventory being released in this launch.",
-    takeaway: "The first homes in a new financial district carry first-mover pricing at about AED 3,076–3,238 per sq ft — compare that against Al Maryah and Al Reem registered sold prices, and confirm ownership terms and service charges before paying an EOI.",
-    source: "Impala Real Estate (Modon)",
-    url: "https://impalarealestate.com/projects/equinox-residences-abu-dhabi/"
-  },
-  {
-    date: "2026-12-09",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Dubai records 2,444 sales worth AED 6.3bn in 1–9 December — 62% off-plan, median AED 1.15m",
-    summary: "Dubai Land Department registered 2,444 property sales worth AED 6.3 billion from 1 to 9 December 2026, per DataDXB's reading of DLD records. Off-plan deals were 62% of sales (1,509 of 2,444), homes accounted for 2,243 sales worth AED 4.5 billion, and the median home price was AED 1,150,000 at AED 1,714 per sq ft. Sama Al Jadaf led by volume with 283 sales, followed by Jaddaf Waterfront with 162.",
-    takeaway: "Off-plan still carries most of Dubai's volume into mid-December, but its share has eased from 70% in the first week — judge any project on its district's registered median price per sq ft over a full month, not a nine-day sample.",
-    source: "DataDXB (DLD data)",
-    url: "https://datadxb.com/data/sales/2026-12"
-  },
-  {
-    date: "2026-12-08",
-    tag: "abudhabi",
-    tagLabel: "Abu Dhabi",
-    title: "Modon unveils AlMarkaz ADGM — 14,000+ homes in central Abu Dhabi with a planned 30-minute rail link to DIFC",
-    summary: "Modon Holding announced AlMarkaz ADGM on 7 December 2026, a 1.3 million sq m masterplan in the centre of Abu Dhabi city, reported by Gulf News on 8 December 2026. The three-district plan includes more than 14,000 homes for over 50,000 residents, seven hotels and resorts led by the UAE's first Equinox hotel and branded residences, and workplaces for more than 40,000 people across over 2,000 company headquarters. AlMarkaz Station on Etihad Rail's planned high-speed line would connect the site to Dubai International Financial Centre in 30 minutes, following the groundbreaking of the 120,000 sq m L'IMAD Towers anchor.",
-    takeaway: "A financial-district masterplan with a rail station is a long-term demand catalyst for central Abu Dhabi — but no homes are on sale yet, so wait for the first release's prices, ownership terms and handover dates before judging it as an investment.",
-    source: "Gulf News (Modon Holding)",
-    url: "https://gulfnews.com/uae/abu-dhabi/etihad-rail-link-to-chop-abu-dhabi-to-dubai-transit-down-to-30-minutes-thanks-to-almarkaz-adgm-megaproject-1.500775053"
   }
 ];
