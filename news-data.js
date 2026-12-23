@@ -4,6 +4,86 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    date: "2026-12-22",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Aldar sells 1,575 homes for AED 5.5bn at The Grounds launch in Dubai",
+    summary: "Aldar announced on 22 December 2026 that it sold 1,575 homes at the launch of The Grounds in Dubai, generating AED 5.5 billion in sales, reported by WAM. After initially launching 1,080 homes, Aldar released further properties to meet demand and recorded AED 3.25 billion in a single day, its highest-ever daily sales volume. The community, developed with Dubai Holding along the D54 opposite Nad Al Sheba, spans nearly four million sq m and is planned for almost 12,000 homes, with gross development value above AED 30 billion.",
+    takeaway: "Record launch demand shows buyer appetite for this location, not that later phases are priced right — with almost 12,000 homes planned, compare any unit's price per sq ft with registered Nad Al Sheba and Dubai Silicon Oasis sold prices and confirm handover in writing.",
+    source: "WAM (Aldar)",
+    url: "https://www.wam.ae/en/article/17l63lu-aldar-generates-aed55-billion-sales-launch-the"
+  },
+  {
+    date: "2026-12-22",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Emirates and Wasl to build six-tower crew community in Wadi Al Safa 4 — about 2,500 homes by end-2029",
+    summary: "Emirates Group signed an agreement with Wasl Group on 22 December 2026 to develop a residential community for around 6,000 cabin crew in Wadi Al Safa 4, Dubai, reported by WAM and Emirates. Six towers will hold approximately 2,500 two- and three-bedroom apartments midway between Dubai International Airport and Al Maktoum International Airport, with residents expected by the end of 2029. It follows Emirates' earlier Dubai Investments Park crew village for more than 12,000 crew.",
+    takeaway: "A 6,000-person crew community is a real population and services signal for Wadi Al Safa and Dubailand, but these homes are staff housing, not rental supply — do not pay a premium nearby until retail and transport actually follow.",
+    source: "WAM / Emirates Group",
+    url: "https://www.wam.ae/en/article/c3vp04a-wasl-group-emirates-develop-housing-for-6000-cabin"
+  },
+  {
+    date: "2026-12-21",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Dubai home values stabilise in November — fourth month without monthly declines, ValuStrat",
+    summary: "Dubai residential capital values rose 0.1% month-on-month in November 2026 to 219.2 points on the ValuStrat Price Index, reported by Khaleej Times on 21 December 2026. It was the fourth consecutive month with no community recording a monthly decline, following a cumulative correction of 10.1% since February 2026; values remained 6.8% lower year-on-year. Off-plan homes still accounted for about 65% of residential transactions in November, even as off-plan registrations fell 12.2% month-on-month.",
+    takeaway: "Stabilising is not the same as rising — with values still 6.8% below a year earlier, compare any off-plan price per sq ft with registered resale prices in the same district and negotiate from evidence, not launch headlines.",
+    source: "Khaleej Times (ValuStrat Price Index)",
+    url: "https://www.khaleejtimes.com/business/dubai-property-prices-stabilise-as-four-month-decline-free-streak-continues"
+  },
+  {
+    date: "2026-12-21",
+    tag: "abudhabi",
+    tagLabel: "Abu Dhabi",
+    title: "Burtville breaks ground on Bab Al Qasr Residence 77, Al Reem Island — handover Q4 2031",
+    summary: "Burtville Developments has broken ground on Bab Al Qasr Beach Resort – Residence 77 on Al Reem Island, Abu Dhabi, reported by Gulf News on 21 December 2026. The 24,830.8 sq m plot will hold three residential towers, an amenities area and a beach club, with fully furnished one- to five-bedroom residences overlooking the ADGM financial district. Completion and handover are scheduled for Q4 2031; prices and the total unit count were not given in the report.",
+    takeaway: "Construction starting is a real delivery signal, but a Q4 2031 handover is a five-year wait — confirm price per sq ft, payment plan, escrow and service charges in writing, and compare against Al Reem registered resale prices before booking.",
+    source: "Gulf News (Burtville Developments)",
+    url: "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-to-get-new-beachfront-residential-resort-on-al-reem-island-1.500791792"
+  },
+  {
+    date: "2026-12-20",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Awqaf Dubai and Union Coop to build AED 108.5m Al Awir Community Centre",
+    summary: "Awqaf Dubai and Union Coop will develop a community centre in Al Awir with an investment of AED 108.5 million, reported by WAM on 20 December 2026. The single-storey building will have about 174,000 sq ft of floor area, including a 44,800 sq ft Union Coop hypermarket, a clinic, a gym, restaurants and shops, with 270 parking spaces and solar power systems. Union Coop will manage and operate the commercial space and said pre-leasing has started; no contractor or completion date was announced.",
+    takeaway: "Everyday retail and services are what turn a new district into a place tenants stay — a useful amenity signal for Al Awir and nearby Warsan, but with no completion date announced, do not pay a premium for it today.",
+    source: "WAM (Awqaf Dubai / Union Coop) via Gulf Constructs",
+    url: "https://gulfconstructs.com/en/articles/dubai-awqaf-union-coop-al-awir-community-centre-aed-108-5-million/"
+  },
+  {
+    date: "2026-12-18",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "HRE and Cheval launch 302 furnished branded homes at Sakura Gardens, Falcon City — opening 2028",
+    summary: "HRE Development and UK hospitality group Cheval Collection launched Cheval Residences Sakura Gardens in Falcon City of Wonders, Dubailand, reported by OffPlan Insider on 18 December 2026 citing the companies' 14 December 2026 announcement. The phase holds 302 fully furnished studios, one- to three-bedroom apartments and townhomes, due to open in 2028. Prices and the payment plan are on request.",
+    takeaway: "Furnished branded homes remove the fit-out step for landlords, but the brand premium and service charge decide the return — get both in writing and compare against standard Sakura Gardens homes before booking.",
+    source: "OffPlan Insider (HRE Development / Cheval Collection)",
+    url: "https://offplaninsider.com/news/hre-cheval-residences-sakura-gardens-302-branded-homes-falcon-city/"
+  },
+  {
+    date: "2026-12-18",
+    tag: "abudhabi",
+    tagLabel: "Abu Dhabi",
+    title: "Abu Dhabi starts unified land-subdivision framework — 540 sq m minimum new plots in the city",
+    summary: "Abu Dhabi's Urban Planning and Permits Centre began implementing a Unified Regulatory Framework for Land Subdivision on 17 December 2026, reported by Khaleej Times on 18 December 2026. In Abu Dhabi City and urban Al Ain, land must measure at least 1,080 sq m before subdivision, each new plot at least 540 sq m with 15 metres of frontage; applications go through TAMM, with final registration after Abu Dhabi Real Estate Centre approval. The framework covers land only, not units within buildings, and excludes designated development and investment areas.",
+    takeaway: "Clearer plot-splitting rules help jointly owned family land become separately registrable plots — for off-plan buyers it changes nothing directly, but it adds future villa-plot supply outside the masterplan districts.",
+    source: "Khaleej Times (Abu Dhabi Media Office / DMT)",
+    url: "https://www.khaleejtimes.com/uae/abu-dhabi-minimum-plot-sizes-for-families-splitting-jointly-owned-land?amp=1"
+  },
+  {
+    date: "2026-12-17",
+    tag: "abudhabi",
+    tagLabel: "Abu Dhabi",
+    title: "Aldar and Arada to build 100-bed Reem Hospital on Yas Island — opening targeted for 2030",
+    summary: "Aldar and Arada announced on 17 December 2026 an agreement to develop a 100-bed multi-specialty hospital on Yas Island, Abu Dhabi, reported by WAM the same day. The facility, operated by Arada subsidiary Reem Hospital under a long-term lease, is targeted to open in 2030 with five operating rooms and more than 75 clinics and therapy rooms. Aldar provides the land and forward-funds development, retaining ownership; Arada oversees delivery.",
+    takeaway: "A hospital is long-term infrastructure that supports Yas Island's family-resident case — it opens in 2030, so do not pay a premium for it today; judge Yas units on registered sold prices and handover dates.",
+    source: "WAM (Aldar / Arada)",
+    url: "https://www.wam.ae/en/article/c3spu0n-aldar-arada-partner-develop-100-bed"
+  },
+  {
     date: "2026-12-17",
     tag: "dubai",
     tagLabel: "Dubai",
@@ -123,84 +203,4 @@ const NEWS_ITEMS = [
     source: "OffPlan Insider (Majid Al Futtaim)",
     url: "https://offplaninsider.com/news/majid-al-futtaim-completes-lagoon-al-ghaf-tilal-al-ghaf/"
   },
-  {
-    date: "2026-12-13",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Meraas awards AED 510m-plus main contract for Nourelle — 236 homes, completion Q4 2028",
-    summary: "Meraas, part of Dubai Holding Real Estate, awarded Al Ashram Contracting a main construction contract worth more than AED 510 million for Nourelle in Madinat Jumeirah Living, announced on 10 December 2026, reported by WAM on 11 December and by OffPlan Insider on 13 December 2026. The project comprises 236 one- to four-bedroom apartments across three residential buildings near Souk Madinat Jumeirah and Jumeirah Beach. Completion is scheduled for Q4 2028, following groundworks awarded in August 2026.",
-    takeaway: "A named main contractor and a Q4 2028 completion date firm up the build timeline — still confirm the current price list, payment plan and handover terms in writing, as completion and buyer handover can differ.",
-    source: "OffPlan Insider (Meraas / WAM)",
-    url: "https://offplaninsider.com/news/meraas-nourelle-main-construction-contract-al-ashram-aed-510m/"
-  },
-  {
-    date: "2026-12-12",
-    tag: "rak",
-    tagLabel: "Ras Al Khaimah",
-    title: "RAK Properties targets about 1,400 home handovers by year-end 2026 at Mina",
-    summary: "RAK Properties is targeting approximately 1,400 homes for handover by the end of 2026, its designated Year of Delivery, reported by Gulf Today on 12 December 2026 citing WAM. The developer has more than 5,000 homes at various stages within its four-million-square-metre Mina masterplan, handed over 264 homes in the first half of 2026, and had made 748 homes available for handover by the end of September. It points to an estimated need for 45,000 new homes in Ras Al Khaimah as population is projected to reach about 650,000 by 2030.",
-    takeaway: "Delivery volume, not launch headlines, is the test in RAK — watch the full-year handover count against the 1,400 target, and check any Mina unit against registered resale prices before buying off-plan nearby.",
-    source: "Gulf Today (WAM / RAK Properties)",
-    url: "https://www.gulftoday.ae/business/2026/12/12/rak-properties-targets-handover-of-1400-new-homes-by-year-end"
-  },
-  {
-    date: "2026-12-12",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Crystal Bay launches Globna in Dubai South — 72 homes from AED 680K, handover Q3 2028",
-    summary: "Crystal Bay Development launched Globna in Dubai South on 12 December 2026, a boutique project with an anticipated sales value of AED 100 million, reported by Golden Hills. The 72 residences range from studios to three-bedroom apartments, with studios from AED 680,000, one-bedrooms from AED 950,000 and two-bedrooms from AED 1.3 million. The payment structure is 20/20/60 with post-handover options extending up to 50 months, and handover is scheduled for Q3 2028.",
-    takeaway: "A small 72-home launch keeps Dubai South entry prices below AED 1 million — but confirm the DLD project number, escrow account and price per sq ft against Dubai South registered sold prices before booking.",
-    source: "Golden Hills (Crystal Bay Development)",
-    url: "https://goldenhills.ae/golden-news/crystal-bay-launches-globna-dubai-south-1212"
-  },
-  {
-    date: "2026-12-12",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Dubai Land Department unveils eight AI and digital services — online sales and off-plan project checks",
-    summary: "The Dubai Land Department showed eight new AI and digital services at GITEX Global 2026, reported by Property Time on 12 December 2026, citing WAM and Gulf Daily News for its PropTech agreements. Digital Real Estate Transactions lets buyers and sellers complete a sale through the Dubai REST app with UAE PASS signing and digital fee payment, while RERA's Real Estate Projects Map lets buyers check registered projects, completion progress, escrow status and developer licences. The Initial Registration platform also brings project registration, unit transactions and escrow management into one system for developers and banks.",
-    takeaway: "Easier official checks are good news for off-plan buyers — use the Projects Map to verify registration, escrow and completion progress on any project before paying an expression of interest.",
-    source: "Property Time (Dubai Land Department / WAM)",
-    url: "https://propertytime.ae/dubai-land-department-gitex-digital-services/"
-  },
-  {
-    date: "2026-12-12",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Dubai transactions reach about AED 10bn in 7–11 December — off-plan 58.6% of sales deals",
-    summary: "Dubai recorded about AED 10 billion in real estate transactions in the week ending 11 December 2026, according to Al Bayan citing Dubai Land Department data, reported on 12 December 2026. From 7 to 11 December there were 3,663 transactions, comprising 2,444 sales worth AED 6.6 billion, 1,023 mortgages worth AED 2.4 billion and 196 gift transactions worth AED 813 million. Off-plan sales were 1,432 deals worth AED 2.6 billion — 58.6% of sales by volume — while ready properties took about 60.6% of sales value.",
-    takeaway: "Volume rebounded after the shorter National Day week, so the rise alone does not prove stronger demand or prices — judge any off-plan project on its district's registered sold prices over a full month.",
-    source: "Al Bayan via Iranian UAE (Dubai Land Department data)",
-    url: "https://iranianuae.ae/en/business/real-estate/What-happened-in-Dubais-real-estate-market-this-week-4811/"
-  },
-  {
-    date: "2026-12-11",
-    tag: "abudhabi",
-    tagLabel: "Abu Dhabi",
-    title: "Guggenheim Abu Dhabi opens on Saadiyat Island — final major museum in the Cultural District",
-    summary: "Guggenheim Abu Dhabi opened to the public on 11 December 2026 on Saadiyat Island, reported by NPR via WCMU. Designed by Frank Gehry, the museum joins Louvre Abu Dhabi, Zayed National Museum, Natural History Museum Abu Dhabi and teamLab Phenomena Abu Dhabi in Saadiyat Cultural District. The Department of Culture and Tourism – Abu Dhabi says the 84,000 sq m building holds 28 galleries, with 11,600 sq m of interior gallery space.",
-    takeaway: "The Cultural District is now complete as a visitor draw, which supports Saadiyat's long-term appeal — but a museum opening is not a price guarantee, so compare any Saadiyat off-plan price per sq ft against registered sold prices before booking.",
-    source: "NPR via WCMU (Department of Culture and Tourism – Abu Dhabi)",
-    url: "https://www.wcmu.org/national-world-news/2026-12-11/guggenheim-abu-dhabi-opens-casting-a-light-on-global-pop-art"
-  },
-  {
-    date: "2026-12-11",
-    tag: "uae",
-    tagLabel: "UAE",
-    title: "Aldar Capital launches US$1bn UAE real estate fund — US$400m anchor commitments secured",
-    summary: "Aldar Capital, the Aldar and Mubadala Capital joint venture, announced its inaugural real estate fund on 11 December 2026, targeting US$1 billion (AED 3.67 billion), reported by Real Estate Market Times. The fund has secured US$400 million (AED 1.47 billion) in agreed anchor commitments, 40% of target, ahead of first close. Its proposed first acquisitions are 6 Falak in Dubai Internet City and Yas Residential Village on Yas Island, Abu Dhabi, for a combined US$219 million, subject to completion.",
-    takeaway: "Institutional money targeting income-producing UAE assets is a confidence signal for the wider market — for off-plan buyers it changes nothing about a single project, so still check escrow, handover date and price per sq ft against registered sales.",
-    source: "Real Estate Market Times (Aldar Capital)",
-    url: "https://www.remtimes.com/blogs/news/aldar-capital-announces-1-billion-uae-real-estate-fund.php"
-  },
-  {
-    date: "2026-12-11",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Dubai records 3,489 sales worth AED 9.4bn in 1–11 December — 60% off-plan, median AED 1.2m",
-    summary: "Dubai Land Department registered 3,489 property sales worth AED 9.4 billion from 1 to 11 December 2026, per DataDXB's reading of DLD records updated 12 December 2026. Off-plan deals were 60% of sales (2,110 of 3,489), homes accounted for 3,190 sales worth AED 6.7 billion, and the median home price was AED 1,200,000 at AED 1,698 per sq ft. Sama Al Jadaf led by volume with 326 sales, followed by Jaddaf Waterfront with 211.",
-    takeaway: "Off-plan still carries most of Dubai's volume in December, though its share is below the 70% seen in the first week — judge any project on its district's registered median price per sq ft over a full month, not an eleven-day sample.",
-    source: "DataDXB (DLD data)",
-    url: "https://datadxb.com/data/sales/2026-12"
-  }
 ];
