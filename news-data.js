@@ -4,6 +4,26 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    date: "2026-12-23",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Mallside Residence handovers begin in Dubai Hills — AED 600m Hilton-branded tower sold out at 2023 launch",
+    summary: "Royal Development Holding announced on 23 December 2026 that handover has started on schedule at Mallside Residence, Curio Collection by Hilton, in Dubai Hills Estate, reported by TradeArabia and Zawya. The AED 600 million tower holds 249 hotel keys and branded residences combined across more than 500,000 sq ft of built-up area, with studios and one- to three-bedroom homes and a pedestrian skybridge to Dubai Hills Mall. The residential offering sold out at its December 2023 launch, and the Mallside Hotel in the same tower is due to open in Q1 2027.",
+    takeaway: "On-schedule handover is the delivery signal off-plan buyers should weight most — for any resale here, compare the price per sq ft and service charges with other Dubai Hills homes, because the Hilton brand premium is already in the price.",
+    source: "UAE Property News (Royal Development Holding)",
+    url: "https://www.uaepropertynews.com/dubai/royal-development-holding-starts-handover-of-aed600-million-mallside-residences-in-dubai-659"
+  },
+  {
+    date: "2026-12-23",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Major Developments signs AED 900m Jumeirah Garden City office project near DIFC",
+    summary: "Major Developments signed an agreement on 23 December 2026 to acquire a commercial plot in Jumeirah Garden City, just off Sheikh Zayed Road, for a proposed office development with an estimated project cost of AED 900 million, reported by Property Time. The company said the site is about 10 minutes from DIFC, Dubai World Trade Centre and Downtown Dubai, with Emirates Towers Metro Station within a 10-minute walk. No office sizes, prices, payment plan or handover date were announced.",
+    takeaway: "A RAK residential developer committing AED 900 million to central Dubai offices is a confidence signal for the DIFC corridor — but with no prices or handover yet, judge any future release on price per sq ft against registered Jumeirah Garden City and DIFC-area office sales.",
+    source: "Property Time (Major Developments)",
+    url: "https://propertytime.ae/major-developments-jumeirah-garden-city-commercial/"
+  },
+  {
     date: "2026-12-22",
     tag: "dubai",
     tagLabel: "Dubai",
@@ -182,25 +202,5 @@ const NEWS_ITEMS = [
     takeaway: "Named contractor, construction under way and a 2028 completion date are the delivery signals off-plan buyers should look for — still check any unit's price per sq ft against Nad Al Sheba Gardens registered resale prices before buying.",
     source: "WAM via Dubai News",
     url: "https://www.dubainews.net/news/279502661/meraas-awards-contracts-worth-over-aed15-billion-to-build-402-homes-at-nad-al-sheba-gardens"
-  },
-  {
-    date: "2026-12-14",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Emirates Group and Dubai South sign MoU to study staff homes near Al Maktoum airport",
-    summary: "Emirates Group and Dubai South signed a memorandum of understanding on 14 December 2026 to carry out technical studies for a future residential community for Emirates employees in Dubai South, reported by OffPlan Insider citing WAM. Work starts with a concept design study and technical and commercial assessments, with no size, cost or timeline given. Emirates is preparing to move operations to Al Maktoum International Airport, which Dubai plans to open as its main airport from 2032.",
-    takeaway: "Planned staff housing supports the long-term demand case around Dubai South, but an MoU is not construction — do not pay a premium for it today; judge Dubai South units on registered sold prices and handover dates.",
-    source: "OffPlan Insider (WAM)",
-    url: "https://offplaninsider.com/news/emirates-group-dubai-south-mou-employee-residential-community/"
-  },
-  {
-    date: "2026-12-13",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Majid Al Futtaim completes Lagoon Al Ghaf at Tilal Al Ghaf — 96,500 sq m swimmable lagoon filled",
-    summary: "Majid Al Futtaim has completed and filled Lagoon Al Ghaf, the swimmable lagoon at the heart of Tilal Al Ghaf in Dubailand, announced on 10 December 2026 and reported by OffPlan Insider on 13 December 2026. The lagoon covers 96,500 square metres and holds 206 million litres of water, with sandy beaches, a waterfront promenade and designated swimming areas for residents, their registered family members and accompanied guests. It uses Crystal Lagoons technology with ten linked treatment, filtration and circulation systems.",
-    takeaway: "A masterplan centrepiece actually delivered is a useful delivery signal for Tilal Al Ghaf buyers — but it does not set prices, so compare any unit's price per sq ft against registered sold prices in the community before booking.",
-    source: "OffPlan Insider (Majid Al Futtaim)",
-    url: "https://offplaninsider.com/news/majid-al-futtaim-completes-lagoon-al-ghaf-tilal-al-ghaf/"
   },
 ];
