@@ -4,6 +4,26 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    date: "2026-12-24",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "DAMAC awards over AED 15.8bn of construction contracts in 2026, hands over 8,800-plus homes",
+    summary: "DAMAC Properties awarded more than AED 15.8 billion in construction contracts during 2026 and handed over more than 8,800 homes, taking cumulative deliveries past 50,000, reported by Gulf News on 24 December 2026. December awards included over AED 1.6 billion to China Energy Engineering Group for DAMAC Riverside, over AED 600 million for the ELO towers in DAMAC Hills 2 and over AED 300 million for Tahiti 1 in DAMAC Islands 2. The company said it will advance a pipeline of more than 55,000 homes in 2027 and beyond, and cited Dubai Land Department data placing it top of Dubai's primary off-plan residential market by transaction value in 2026.",
+    takeaway: "Named contractors and 8,800 handovers in one year are real delivery evidence — still judge any DAMAC unit on its own project's construction progress, escrow and price per sq ft against registered sales nearby, because a 55,000-home pipeline also means heavy future supply in its communities.",
+    source: "Gulf News (DAMAC Properties)",
+    url: "https://gulfnews.com/amp/story/business%2Fproperty%2Fdamac-awards-dh158-billion-in-construction-contracts-in-2026-1.500795176"
+  },
+  {
+    date: "2026-12-23",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Naïa Island off Jumeirah passes AED 11bn in sales as reclamation completes — plot handovers July 2027",
+    summary: "Shamal Holding announced on 23 December 2026 that Naïa Island Dubai has surpassed AED 11 billion in sales since its August 2025 unveiling, with nearly AED 4 billion of that in 2026, reported by WAM. Land reclamation off the Jumeirah coastline is now 100% complete, infrastructure works are expected to start in Q1 2027, and private estate plot handovers remain on track for July 2027. The island will be centred on the region's first Cheval Blanc Maison, due in 2030.",
+    takeaway: "Completed reclamation and a dated plot handover de-risk the land story, but buyers are purchasing plots to build on, not finished homes — total cost includes construction, so compare all-in cost per sq ft with finished Jumeirah and Palm Jumeirah homes before committing.",
+    source: "WAM (Shamal Holding)",
+    url: "https://www.wam.ae/en/article/c3wafw0-na%C3%AFa-island-shamal-surpasses-aed11-billion-sales"
+  },
+  {
     date: "2026-12-23",
     tag: "dubai",
     tagLabel: "Dubai",
@@ -182,25 +202,5 @@ const NEWS_ITEMS = [
     takeaway: "Off-plan still carries most of Dubai's December volume — judge any project on its district's registered median price per sq ft over a full month, not a half-month sample.",
     source: "DataDXB (DLD data)",
     url: "https://datadxb.com/data/sales/2026-12"
-  },
-  {
-    date: "2026-12-14",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Aldar launches The Grounds in Dubai — AED 30bn-plus masterplan, almost 12,000 homes opposite Nad Al Sheba",
-    summary: "Aldar, with Dubai Holding, launched The Grounds on 14 December 2026, described as its largest development in Dubai so far and worth more than AED 30 billion, reported by OffPlan Insider citing WAM and The National. The masterplan spans nearly four million square metres along Sheikh Zayed bin Hamdan Al Nahyan Street (D54), opposite Nad Al Sheba and beside Dubai Silicon Oasis, with almost 12,000 homes and apartments planned and a Dubai Metro Blue Line connection planned. Phase 1 releases more than 1,080 villas, semi-detached villas and townhouses, with townhouse prices from AED 2.65 million.",
-    takeaway: "A 12,000-home masterplan is a long-term supply story, not a quick flip — compare the AED 2.65 million entry price per sq ft against Nad Al Sheba and Dubai Silicon Oasis registered sold prices, and confirm handover and payment terms in writing before booking.",
-    source: "OffPlan Insider (WAM / The National)",
-    url: "https://offplaninsider.com/news/aldar-launches-the-grounds-dubai-aed-30bn-12000-homes/"
-  },
-  {
-    date: "2026-12-14",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Meraas awards AED 1.5bn-plus contracts for 402 Nad Al Sheba Gardens homes — completion scheduled 2028",
-    summary: "Meraas, part of Dubai Holding Real Estate, awarded contracts worth over AED 1.5 billion to GCC Contracting to build 402 villas and townhouses across Phases 8, 9 and 10 of Nad Al Sheba Gardens, reported by WAM on 14 December 2026. Construction is under way, with completion scheduled for 2028. The awards follow a separate contract of nearly AED 1 billion in September 2026 for 272 homes in Phase 7, taking the two awards to 674 homes across four phases.",
-    takeaway: "Named contractor, construction under way and a 2028 completion date are the delivery signals off-plan buyers should look for — still check any unit's price per sq ft against Nad Al Sheba Gardens registered resale prices before buying.",
-    source: "WAM via Dubai News",
-    url: "https://www.dubainews.net/news/279502661/meraas-awards-contracts-worth-over-aed15-billion-to-build-402-homes-at-nad-al-sheba-gardens"
-  },
+  }
 ];
