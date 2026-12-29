@@ -4,6 +4,76 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    date: "2026-12-28",
+    tag: "abudhabi",
+    tagLabel: "Abu Dhabi",
+    title: "Abu Dhabi direct sales rise to 637 homes worth about AED 3bn in week to 27 December",
+    summary: "Abu Dhabi recorded 637 direct sales worth about AED 3 billion in the week ending 27 December 2026, according to ADXinteract figures reported by Expert Bridge on 28 December 2026. The count rose 14.2% and value rose 66.7% against the previous week, with the median reaching AED 1,930 per sq ft, up 3.9%. Bashayer Residences phases 5 and 6 accounted for 145 of the sales, or 22.8% of the total.",
+    takeaway: "Rising value with a higher median shows buyers paid more that week, not that every Abu Dhabi home gained value — compare any off-plan price per sq ft with registered sales in the same district and check what the developer still offers directly before paying an assignment premium.",
+    source: "Expert Bridge (ADXinteract)",
+    url: "https://expertbridge.ae/weekly-investment-brief-2026-12-28/"
+  },
+  {
+    date: "2026-12-28",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Zoya breaks ground on AED 150m Izel in Dubai Land Residence Complex — handover targeted Q3 2028",
+    summary: "Zoya Developments has started construction on Izel, an AED 150 million residential project in Dubai Land Residence Complex, announced on 28 December 2026 and reported by Dubai Business Review on 29 December 2026. The fully furnished scheme holds studios and one- and two-bedroom apartments near Dubai International Academic City, with handover targeted for Q3 2028. Prices, unit count and the payment plan were not given in the report.",
+    takeaway: "Moving from launch to construction is the delivery signal to weight most with a boutique developer — still confirm escrow, price per sq ft against registered DLRC sales, service charges and the handover clause in writing before booking.",
+    source: "Dubai Business Review (Zoya Developments)",
+    url: "https://dubaibusinessreview.ae/news/zoya-developments-breaks-ground-aed-150m-izel-dubai-land-residence-complex/"
+  },
+  {
+    date: "2026-12-27",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Dubai off-plan sales pass AED 250bn by mid-December 2026 as launches fall to about 100",
+    summary: "Dubai off-plan transactions passed AED 250 billion by mid-December 2026, according to fäm Properties figures reported by Khaleej Times and summarised by Estate Magazine on 27 December 2026. About 100 new projects launched in 2026 against more than 600 in 2025, and new off-plan homes entering the market fell from 164,123 in 2025 to 84,383 in 2026, which fäm links mainly to shrinking land availability. The same figures put 546,399 homes under construction, 457,203 of them less than 60% complete, with 47,964 handed over in 2026.",
+    takeaway: "Money is still flowing into off-plan, but into far fewer launches — judge any 2027 booking on construction progress, escrow and price per sq ft against registered resale prices, not on the AED 250 billion headline.",
+    source: "Estate Magazine (fäm Properties via Khaleej Times)",
+    url: "https://estatemagazine.ae/dubai-off-plan-sales-dh250-billion-2026/"
+  },
+  {
+    date: "2026-12-26",
+    tag: "rak",
+    tagLabel: "Ras Al Khaimah",
+    title: "Marjan CEO on CNBC: US$5.7bn Wynn Al Marjan Island targeting September 2027 opening",
+    summary: "Marjan Group chief executive Abdulla Al Abdouli discussed Ras Al Khaimah's growth plans with CNBC in an interview published on 26 December 2026, centred on the US$5.7 billion Wynn Al Marjan Island integrated resort. He described 1,532 hotel keys, around 98 marina berths, roughly 500 metres of beachfront and 22 food and beverage venues, with the resort targeting a September 2027 opening. CNBC noted Marjan's wider pipeline across Al Marjan Island, Marjan Beach and RAK Central, with thousands of homes and hotel rooms planned.",
+    takeaway: "A dated September 2027 opening gives RAK buyers a real catalyst to underwrite against, not a promise — compare any Al Marjan price per sq ft with registered RAK resale prices and check handover timing against the opening before paying a Wynn premium.",
+    source: "CNBC (Marjan Group)",
+    url: "https://www.youtube.com/watch?v=6bTarLo_M2Q"
+  },
+  {
+    date: "2026-12-26",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Dubai logs 3,672 property sales worth AED 7.9bn in a week — off-plan takes 78% of deals",
+    summary: "Dubai recorded 3,672 property sales worth AED 7.9 billion in the week reported by Al Bayan on 25 December 2026 from Dubai Land Department figures. Off-plan homes accounted for 2,864 of the sales at AED 4.3 billion, against 808 ready properties at AED 3.5 billion, while total dealings including mortgages and gifts reached 4,679 worth AED 12.4 billion. Al Ruwayyah First led areas by sales value at AED 1.3 billion, ahead of Business Bay at AED 410 million.",
+    takeaway: "Off-plan still drives Dubai deal count even in a holiday week — volume is not the same as value growth, so compare any launch price per sq ft with registered resale prices in the same district before booking.",
+    source: "Al Bayan (Dubai Land Department data)",
+    url: "https://khabirproperties.com/en/news/2026-12-26"
+  },
+  {
+    date: "2026-12-25",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Dubai issues new rental laws — mandatory lease registration, three-month eviction notice, judges to rule on disputes",
+    summary: "Dubai issued two new rental laws on 25 December 2026, reported by Khaleej Times the same day. Law No. 31 of 2026 requires written tenancy contracts registered with the Dubai Land Department, gives parties three months to register existing unregistered leases, and requires landlords to notify tenants of eviction reasons at least three months before the eviction date unless otherwise agreed. Law No. 25 of 2026, effective 1 January 2027, moves the Rental Disputes Center under the Dubai Judicial Council, with all rental disputes adjudicated exclusively by judges.",
+    takeaway: "Clearer registration and judge-led disputes strengthen the legal footing for Dubai landlords — if you rent out a home, make sure the lease is written and DLD-registered, because claims from unregistered contracts will no longer be permitted.",
+    source: "Khaleej Times",
+    url: "https://www.khaleejtimes.com/uae/dubai-rental-laws-registered-leases-3-month-eviction-notices"
+  },
+  {
+    date: "2026-12-25",
+    tag: "dubai",
+    tagLabel: "Dubai",
+    title: "Rabdan Avenue launches in Nad Al Sheba, Meydan — 147 homes from AED 1.3m, handover Q2 2029",
+    summary: "Rabdan Developments launched Rabdan Avenue in Nad Al Sheba, Meydan, on 25 December 2026, reported by OffPlan Insider the same day. The project holds 147 one- to three-bedroom apartments and duplexes, with prices from AED 1.3 million on a 10/30/60 payment plan and handover scheduled for Q2 2029. The expression of interest is AED 25,000 and fully refundable, with EOI holders choosing first; duplexes have private pools and the building has a rooftop infinity pool.",
+    takeaway: "A small 147-home building in Meydan is a different supply story from a mega-community — still compare the price per sq ft with registered Nad Al Sheba and Meydan resale prices, and confirm escrow, service charges and the handover clause in writing before booking.",
+    source: "OffPlan Insider (Rabdan Developments)",
+    url: "https://offplaninsider.com/guides/new-dubai-launches-this-week/"
+  },
+  {
     date: "2026-12-24",
     tag: "dubai",
     tagLabel: "Dubai",
@@ -133,74 +203,4 @@ const NEWS_ITEMS = [
     source: "Khaleej Times (Property Finder)",
     url: "https://www.khaleejtimes.com/business/dubai-property-discounts-settle-at-45-9-per-cent-as-buyers-return"
   },
-  {
-    date: "2026-12-17",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "IRTH and Rove launch Rove Home The Greens — 201 furnished homes, handover December 2029",
-    summary: "IRTH Group and Rove Hotels launched Rove Home The Greens on 17 December 2026, reported by OffPlan Insider on 18 December 2026 citing TradeArabia. The building holds 201 fully furnished one- and two-bedroom apartments in The Greens, Emirates Living, with handover expected in December 2029. Under the companies' Managed Living model, Rove runs the building and owners choose one of three pathways for how the home is managed and let; prices, sizes and the payment plan are on request.",
-    takeaway: "A managed, furnished product in an established community suits hands-off landlords, but the three pathways change what an owner pays and receives — get the full terms and compare the price with similar Greens resale homes before booking.",
-    source: "OffPlan Insider (TradeArabia / IRTH and Rove)",
-    url: "https://offplaninsider.com/news/irth-rove-home-the-greens-launch-201-furnished-homes-managed-living/"
-  },
-  {
-    date: "2026-12-16",
-    tag: "abudhabi",
-    tagLabel: "Abu Dhabi",
-    title: "Modon sells out Equinox Residences Abu Dhabi in hours — 225 homes, AED 1bn in sales",
-    summary: "Modon announced on 16 December 2026 that Equinox Residences Abu Dhabi, the first residential offering at its AlMarkaz ADGM masterplan, sold out within a few hours of going on sale, generating AED 1 billion in sales, reported by Gulf News. The 31-storey tower holds 225 residences beside the UAE's first Equinox Hotel and steps from Etihad Rail's planned AlMarkaz Station. AlMarkaz ADGM is planned for more than 14,000 homes and workplaces for more than 40,000 people, with a planned 30-minute rail link to Dubai International Financial Centre.",
-    takeaway: "A first-release sellout shows demand for this district, not that resale prices will rise — with more than 14,000 homes planned at AlMarkaz, judge later releases on price per sq ft against registered Abu Dhabi sales and confirmed handover dates.",
-    source: "Gulf News (Modon)",
-    url: "https://gulfnews.com/amp/story/business%2Fproperty%2Fequinox-residences-abu-dhabi-sells-out-with-dh1-billion-sales-1.500785265"
-  },
-  {
-    date: "2026-12-16",
-    tag: "uae",
-    tagLabel: "UAE",
-    title: "Abu Dhabi branded-home sales up 316% to over AED 12.1bn in Jan–Sep 2026 — CBRE; Dubai down 55%",
-    summary: "CBRE Middle East released its UAE Branded Residence Report 2026 on 16 December 2026, reported by OffPlan Insider on 17 December 2026. Abu Dhabi branded sales rose 195% by volume to 1,750 homes and 316% by value to more than AED 12.1 billion in January to September 2026, with about 97% sold off-plan, while Dubai recorded 4,109 sales worth AED 21.7 billion, down 42% by volume and 55% by value. About 53,000 more branded homes are due across Dubai, Abu Dhabi and Ras Al Khaimah by 2031, including about 10,900 in Ras Al Khaimah from 2027 to 2030.",
-    takeaway: "Branded homes carry a large premium — about 65% in Dubai and about 83% over standard off-plan in Abu Dhabi per CBRE — so compare any branded unit with similar non-branded homes nearby and check service charges before paying for the name.",
-    source: "OffPlan Insider (CBRE Middle East)",
-    url: "https://offplaninsider.com/news/cbre-uae-branded-residences-2026-abu-dhabi-sales-up-316-percent/"
-  },
-  {
-    date: "2026-12-16",
-    tag: "rak",
-    tagLabel: "Ras Al Khaimah",
-    title: "Ras Al Khaimah's new off-plan law strengthens buyer protections — escrow controls and area-shortfall compensation",
-    summary: "Pinsent Masons analysed Ras Al Khaimah Law No. 10 of 2026 on the Regulation of Real Estate Development on 16 December 2026; the law replaces the 2023 regime and applies across the emirate, including its economic free zones. It tightens controls on project escrow accounts, requires developers to compensate buyers where the actual area is more than 5% smaller than in the sale documents, sets up a judicial committee for stalled or cancelled projects, and retains the requirement for developers to fund at least 20% of construction costs from their own resources. It also revises purchaser-default remedies, with prescribed limits on what developers may retain and deadlines for refunds.",
-    takeaway: "Stronger escrow and refund rules are good news for RAK off-plan buyers, but default still carries prescribed deductions — read the default and refund clauses in any SPA before signing, and confirm the project's escrow arrangements in writing.",
-    source: "Pinsent Masons",
-    url: "https://www.pinsentmasons.com/out-law/analysis/rak-real-estate-law-review-project-financing"
-  },
-  {
-    date: "2026-12-15",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Nakheel launches Palm Springs Phase 2 — after Phase 1 sellout of 977 homes for AED 5.5bn",
-    summary: "Nakheel, part of Dubai Holding Real Estate, launched the second phase of Palm Springs in southern Dubai on 15 December 2026, reported by Businessmen ME. The new release adds Aliso three- and four-bedroom townhouses beside Palm Jebel Ali, following the November first phase, which sold all 977 Aliso homes and Rancho villas for AED 5.5 billion. Palm Springs spans 3.8 million square metres across 15 neighbourhoods planned for about 50,000 residents, with a planned Dubai Metro station connection.",
-    takeaway: "A Phase 1 sellout shows demand for this location, not that Phase 2 is priced right — confirm prices, payment plan and handover in writing, and compare the price per sq ft against registered sold prices nearby before booking.",
-    source: "Businessmen ME (Nakheel)",
-    url: "https://www.businessmen-me.com/en/2518/nakheel-launches-second-phase-of-dubais-palm-springs-development"
-  },
-  {
-    date: "2026-12-15",
-    tag: "uae",
-    tagLabel: "UAE",
-    title: "Abu Dhabi apartment prices up 11% year-on-year in Q3 2026, RAK villas up 4.3% — Cavendish Maxwell",
-    summary: "Abu Dhabi City apartment prices rose 11% year-on-year in Q3 2026 and villa prices rose 8.9%, while Ras Al Khaimah villa prices rose 4.3% and apartment prices 2.7%, according to Cavendish Maxwell's review for Property Time's December 2026 issue, published 15 December 2026. Dubai prices stood at US$447 per sq ft in September 2026, 2.2% lower year-on-year, edging up 0.3% in Q3 after a 2.6% fall in Q2. Abu Dhabi City sales value rose 39.2% year-on-year in Q3 to AED 26.4 billion across about 5,900 transactions.",
-    takeaway: "Growth is now emirate- and district-specific, not UAE-wide — in Abu Dhabi and RAK check the exact district's registered prices, and in Dubai use the repricing to negotiate rather than assuming further falls.",
-    source: "Property Time (Cavendish Maxwell / Property Monitor)",
-    url: "https://propertytime.ae/uae-residential-market-repricing-2027-outlook/"
-  },
-  {
-    date: "2026-12-15",
-    tag: "dubai",
-    tagLabel: "Dubai",
-    title: "Dubai records 4,545 sales worth AED 12.1bn in 1–15 December — 62% off-plan, median AED 1.22m",
-    summary: "Dubai Land Department registered 4,545 property sales worth AED 12.1 billion from 1 to 15 December 2026, per DataDXB's reading of DLD records. Off-plan deals were 62% of sales (2,839 of 4,545), homes accounted for 4,182 sales worth AED 8.9 billion, and the median home price was AED 1,221,655 at AED 1,698 per sq ft. Sama Al Jadaf led by volume with 408 sales, followed by Jaddaf Waterfront with 336.",
-    takeaway: "Off-plan still carries most of Dubai's December volume — judge any project on its district's registered median price per sq ft over a full month, not a half-month sample.",
-    source: "DataDXB (DLD data)",
-    url: "https://datadxb.com/data/sales/2026-12"
-  }
 ];
