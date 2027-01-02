@@ -4,6 +4,36 @@
    Only add items with a named published source and a real date. No hype. */
 const NEWS_ITEMS = [
   {
+    "date": "2027-01-01",
+    "tag": "dubai",
+    "tagLabel": "Dubai",
+    "title": "Dubai closes 2026 as third-highest sales year on record — AED 476.1bn, off-plan 67% of deals",
+    "summary": "Dubai recorded AED 476.09 billion of property sales across 159,396 deals in 2026, according to Dubai Land Department data reported by Emarat Al Youm on 1 January 2027; with mortgages and gifts, all transactions reached about AED 736.2 billion. Off-plan sales were 107,105 deals worth AED 225.18 billion, or 67% of deals, and W Capital via Zawya called 2026 the third-highest sales year on record. Sales value was still about 30% below the 2025 record of AED 680 billion, though 16% above 2023, and W Capital put the median price at about AED 1,710 per sq ft, up 2.4% on 2025.",
+    "takeaway": "A third-highest year with a steadier median shows depth, not a guarantee — in 2027 compare any off-plan price per sq ft with registered resale prices in the same district and negotiate from that evidence.",
+    "source": "OffPlan Insider (DLD via Emarat Al Youm; W Capital via Zawya)",
+    "url": "https://offplaninsider.com/news/dubai-property-sales-2026-full-year-aed-476bn/"
+  },
+  {
+    "date": "2027-01-01",
+    "tag": "abudhabi",
+    "tagLabel": "Abu Dhabi",
+    "title": "Abu Dhabi rental index takes effect — renewal rises capped at 0% to 20%",
+    "summary": "From 1 January 2027, the maximum rent increase at renewal for an Abu Dhabi home is 0%, 5%, 10%, 15% or 20%, depending on how far the current rent sits below an official rental index, under the ADREC and ADGM framework announced on 29 December 2026 and reported by Off Plan Live on 1 January 2027. If rent is at, above or up to 5% below the index, no increase is allowed; new tenancy contracts are not covered. Landlords and tenants check the cap with the official Rental Index Calculator, through ADGM's AccessRP for Al Reem and Al Maryah islands.",
+    "takeaway": "A published index makes Abu Dhabi rental income easier to underwrite — before buying for yield, check the unit's index position and model the capped renewal, not an assumed market rise.",
+    "source": "Off Plan Live (ADREC / ADGM via Abu Dhabi Media Office)",
+    "url": "https://offplanlive.com/news/abu-dhabi-rental-index-rent-renewal-caps-2027/"
+  },
+  {
+    "date": "2026-12-31",
+    "tag": "dubai",
+    "tagLabel": "Dubai",
+    "title": "Al Ghurair launches 80-home Tessera in Dubai South from AED 2.1m — completion 2028",
+    "summary": "Al Ghurair Development launched Tessera, an 80-home project in Dubai South with prices starting from AED 2.1 million, a 35/65 payment plan and completion scheduled for 2028, Gulf News reported on 31 December 2026. The mix covers three-bedroom residences and two-bedroom duplexes and lateral homes, about 15 minutes from Al Maktoum International Airport. The developer is preparing projects worth AED 13 billion for launch, according to the report.",
+    "takeaway": "A small 80-home scheme near the airport is a different supply story from a mega-community — still compare price per sq ft with registered Dubai South resale prices and confirm escrow, service charges and handover in writing before booking.",
+    "source": "Gulf Estate Gazette (Gulf News)",
+    "url": "https://gulfestategazette.com/al-ghurair-development-launches-80-home-tessera-in-dubai-south-from-dh2-1/"
+  },
+  {
     "date": "2026-12-30",
     "tag": "dubai",
     "tagLabel": "Dubai",
@@ -172,35 +202,5 @@ const NEWS_ITEMS = [
     "takeaway": "Stabilising is not the same as rising — with values still 6.8% below a year earlier, compare any off-plan price per sq ft with registered resale prices in the same district and negotiate from evidence, not launch headlines.",
     "source": "Khaleej Times (ValuStrat Price Index)",
     "url": "https://www.khaleejtimes.com/business/dubai-property-prices-stabilise-as-four-month-decline-free-streak-continues"
-  },
-  {
-    "date": "2026-12-21",
-    "tag": "abudhabi",
-    "tagLabel": "Abu Dhabi",
-    "title": "Burtville breaks ground on Bab Al Qasr Residence 77, Al Reem Island — handover Q4 2031",
-    "summary": "Burtville Developments has broken ground on Bab Al Qasr Beach Resort – Residence 77 on Al Reem Island, Abu Dhabi, reported by Gulf News on 21 December 2026. The 24,830.8 sq m plot will hold three residential towers, an amenities area and a beach club, with fully furnished one- to five-bedroom residences overlooking the ADGM financial district. Completion and handover are scheduled for Q4 2031; prices and the total unit count were not given in the report.",
-    "takeaway": "Construction starting is a real delivery signal, but a Q4 2031 handover is a five-year wait — confirm price per sq ft, payment plan, escrow and service charges in writing, and compare against Al Reem registered resale prices before booking.",
-    "source": "Gulf News (Burtville Developments)",
-    "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-to-get-new-beachfront-residential-resort-on-al-reem-island-1.500791792"
-  },
-  {
-    "date": "2026-12-20",
-    "tag": "dubai",
-    "tagLabel": "Dubai",
-    "title": "Awqaf Dubai and Union Coop to build AED 108.5m Al Awir Community Centre",
-    "summary": "Awqaf Dubai and Union Coop will develop a community centre in Al Awir with an investment of AED 108.5 million, reported by WAM on 20 December 2026. The single-storey building will have about 174,000 sq ft of floor area, including a 44,800 sq ft Union Coop hypermarket, a clinic, a gym, restaurants and shops, with 270 parking spaces and solar power systems. Union Coop will manage and operate the commercial space and said pre-leasing has started; no contractor or completion date was announced.",
-    "takeaway": "Everyday retail and services are what turn a new district into a place tenants stay — a useful amenity signal for Al Awir and nearby Warsan, but with no completion date announced, do not pay a premium for it today.",
-    "source": "WAM (Awqaf Dubai / Union Coop) via Gulf Constructs",
-    "url": "https://gulfconstructs.com/en/articles/dubai-awqaf-union-coop-al-awir-community-centre-aed-108-5-million/"
-  },
-  {
-    "date": "2026-12-18",
-    "tag": "dubai",
-    "tagLabel": "Dubai",
-    "title": "HRE and Cheval launch 302 furnished branded homes at Sakura Gardens, Falcon City — opening 2028",
-    "summary": "HRE Development and UK hospitality group Cheval Collection launched Cheval Residences Sakura Gardens in Falcon City of Wonders, Dubailand, reported by OffPlan Insider on 18 December 2026 citing the companies' 14 December 2026 announcement. The phase holds 302 fully furnished studios, one- to three-bedroom apartments and townhomes, due to open in 2028. Prices and the payment plan are on request.",
-    "takeaway": "Furnished branded homes remove the fit-out step for landlords, but the brand premium and service charge decide the return — get both in writing and compare against standard Sakura Gardens homes before booking.",
-    "source": "OffPlan Insider (HRE Development / Cheval Collection)",
-    "url": "https://offplaninsider.com/news/hre-cheval-residences-sakura-gardens-302-branded-homes-falcon-city/"
   }
 ];
